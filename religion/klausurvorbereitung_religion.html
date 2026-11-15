@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Religionsklausur 12 – Lernportal</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#0f0e17;
+  --sf:#1a1928;
+  --cd:#22213a;
+  --a1:#e8a838;
+  --a2:#4ecdc4;
+  --a3:#ff6b6b;
+  --a4:#a8dadc;
+  --tx:#fffffe;
+  --mu:#a7a9be;
+  --bd:rgba(255,255,255,.07);
+  color-scheme:dark;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--tx);
+  font:15px/1.6 "DM Sans",system-ui,sans-serif;
+  min-height:100vh;
+  overflow-x:hidden;
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background:radial-gradient(ellipse 80% 50% at 20% 10%,rgba(232,168,56,.08),transparent 60%),radial-gradient(ellipse 60% 40% at 80% 80%,rgba(78,205,196,.07),transparent 60%);
+  pointer-events:none;
+  z-index:0;
+}
+header,.tabs,main,footer{
+  position:relative;
+  z-index:1;
+  max-width:1100px;
+  margin-left:auto;
+  margin-right:auto;
+  padding-left:24px;
+  padding-right:24px;
+}
+header{
+  text-align:center;
+  padding-top:48px;
+  padding-bottom:32px;
+  border-bottom:1px solid var(--bd);
+}
+.badge{
+  display:inline-block;
+  background:rgba(232,168,56,.15);
+  border:1px solid rgba(232,168,56,.4);
+  color:var(--a1);
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  padding:6px 16px;
+  border-radius:20px;
+  margin-bottom:20px;
+}
+h1,h2,h3{
+  font-family:"Playfair Display",Georgia,serif;
+  line-height:1.2;
+  margin:0 0 .5em;
+}
+h1{
+  font-size:clamp(32px,5vw,56px);
+  font-weight:900;
+  margin-bottom:12px;
+  background:linear-gradient(135deg,#fffffe,var(--a1));
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+header p{color:var(--mu);margin:0}
+h2{
+  font-size:22px;
+  font-weight:700;
+  margin:1.6em 0 20px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+h2::after{
+  content:"";
+  flex:1;
+  height:1px;
+  background:var(--bd);
+}
+section>h2:first-child{margin-top:0}
+h3{font-size:17px;font-weight:700;color:var(--tx)}
+.tabs{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  justify-content:center;
+  margin-top:28px;
+  margin-bottom:32px;
+}
+.tab{
+  padding:10px 18px;
+  border-radius:10px;
+  border:1px solid var(--bd);
+  background:var(--sf);
+  color:var(--mu);
+  font:500 13px "DM Sans",sans-serif;
+  cursor:pointer;
+  transition:all .2s;
+}
+.tab:hover{border-color:var(--a1);color:var(--a1)}
+.tab[aria-selected=true]{
+  background:var(--a1);
+  border-color:var(--a1);
+  color:#0f0e17;
+  font-weight:600;
+}
+button:focus-visible,input:focus-visible,select:focus-visible,.fc:focus-visible{
+  outline:3px solid var(--a2);
+  outline-offset:2px;
+}
+main{padding-bottom:16px}
+section{display:none}
+section.on{
+  display:block;
+  animation:fi .4s ease;
+}
+@keyframes fi{
+  from{opacity:0;transform:translateY(12px)}
+  to{opacity:1;transform:none}
+}
+p{color:var(--mu);font-size:14px;line-height:1.7;margin:.4em 0}
+b,strong{color:var(--tx)}
+.c{
+  background:var(--cd);
+  border:1px solid var(--bd);
+  border-radius:16px;
+  padding:24px;
+  margin:14px 0;
+  transition:transform .2s,border-color .2s;
+}
+.c:hover{border-color:rgba(255,255,255,.15)}
+.g{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:16px;
+  margin:14px 0;
+}
+.g .c{margin:0}
+.g .c:hover{transform:translateY(-3px)}
+.card-icon{font-size:28px;margin-bottom:12px}
+.k{
+  background:var(--cd);
+  border:1px solid rgba(232,168,56,.3);
+  border-left:4px solid var(--a1);
+  border-radius:12px;
+  padding:18px 22px;
+  margin:14px 0;
+  color:var(--mu);
+  font-size:14px;
+  line-height:1.7;
+}
+.w{
+  background:rgba(255,107,107,.1);
+  border:1px solid rgba(255,107,107,.3);
+  border-left:4px solid var(--a3);
+  border-radius:12px;
+  padding:14px 18px;
+  margin:14px 0;
+  color:var(--mu);
+  font-size:13.5px;
+}
+ul{list-style:none;padding:0;margin:.3em 0}
+ul li{
+  position:relative;
+  padding:6px 0 6px 22px;
+  color:var(--mu);
+  font-size:13.5px;
+  line-height:1.55;
+  border-bottom:1px solid var(--bd);
+}
+ul li:last-child{border-bottom:0}
+ul li::before{
+  content:"→";
+  position:absolute;
+  left:0;
+  color:var(--a1);
+}
+li ul{margin-top:4px}
+li ul li{border:0;padding-top:3px;padding-bottom:3px}
+ol{padding-left:1.4em;margin:.4em 0}
+ol li{color:var(--mu);font-size:13.5px;padding:5px 0 5px 6px}
+ol li::marker{color:var(--a1);font-weight:700}
+.tag{
+  display:inline-block;
+  background:rgba(232,168,56,.2);
+  color:var(--a1);
+  border-radius:6px;
+  padding:3px 10px;
+  font-weight:600;
+  font-size:12px;
+  letter-spacing:.5px;
+}
+.tw{
+  background:var(--cd);
+  border:1px solid var(--bd);
+  border-radius:16px;
+  overflow-x:auto;
+  margin:14px 0;
+}
+table{border-collapse:collapse;width:100%;min-width:480px}
+th,td{
+  padding:12px 18px;
+  text-align:left;
+  vertical-align:top;
+  border-bottom:1px solid var(--bd);
+  font-size:13.5px;
+  color:var(--mu);
+}
+th{background:rgba(232,168,56,.1);color:var(--a1);font-weight:600}
+tr:last-child td{border-bottom:0}
+td:first-child{color:var(--tx);font-weight:500}
+.c .tw{background:var(--sf)}
+.btn{
+  border:0;
+  background:var(--a1);
+  color:#0f0e17;
+  border-radius:10px;
+  padding:10px 18px;
+  font:600 13px "DM Sans",sans-serif;
+  cursor:pointer;
+  transition:all .2s;
+}
+.btn:hover{filter:brightness(1.1)}
+.btn.s{background:var(--sf);color:var(--mu);border:1px solid var(--bd)}
+.btn.s:hover{border-color:var(--a1);color:var(--a1)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0}
+.fc{
+  min-height:220px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  font:700 22px/1.4 "Playfair Display",Georgia,serif;
+  cursor:pointer;
+  background:var(--cd);
+  border:1px solid rgba(232,168,56,.4);
+  box-shadow:0 0 40px rgba(232,168,56,.08);
+  border-radius:20px;
+  padding:28px;
+  user-select:none;
+  transition:all .2s;
+}
+.fc.back{
+  background:linear-gradient(135deg,var(--a1),#f0c36a);
+  color:#0f0e17;
+  font:500 17px/1.6 "DM Sans",sans-serif;
+}
+.bar{
+  height:10px;
+  background:var(--sf);
+  border:1px solid var(--bd);
+  border-radius:99px;
+  overflow:hidden;
+}
+.bar i{
+  display:block;
+  height:100%;
+  background:linear-gradient(90deg,var(--a1),var(--a2));
+  width:0;
+  transition:width .3s;
+}
+.opt{
+  display:block;
+  width:100%;
+  text-align:left;
+  margin:10px 0;
+  border:1px solid var(--bd);
+  background:var(--sf);
+  color:var(--mu);
+  border-radius:10px;
+  padding:12px 16px;
+  font:13.5px "DM Sans",sans-serif;
+  cursor:pointer;
+  transition:all .2s;
+}
+.opt:hover:not(:disabled){border-color:var(--a1);color:var(--tx)}
+.opt.ok{background:rgba(78,205,196,.15);border-color:var(--a2);color:var(--a2)}
+.opt.no{background:rgba(255,107,107,.15);border-color:var(--a3);color:var(--a3)}
+.chk label{
+  display:flex;
+  gap:12px;
+  align-items:flex-start;
+  padding:9px 0;
+  border-bottom:1px solid var(--bd);
+  cursor:pointer;
+  color:var(--mu);
+  font-size:14px;
+}
+.chk label:last-child{border:0}
+.chk label:hover{color:var(--tx)}
+.chk input{width:20px;height:20px;margin-top:1px;accent-color:var(--a2)}
+select{font:inherit;padding:8px 10px;border-radius:8px;border:1px solid var(--bd);background:var(--sf);color:var(--tx)}
+small{color:var(--mu)}
+footer{
+  text-align:center;
+  padding-top:40px;
+  padding-bottom:32px;
+  color:var(--mu);
+  font-size:12px;
+  border-top:1px solid var(--bd);
+  margin-top:60px;
+}
+footer span{color:var(--a1)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="badge">Religion · Klasse 12 (Gymnasium Sachsen) · Klausurvorbereitung</div>
+  <h1>Was ist der Mensch & Ethik</h1>
+  <p>Interaktives Repetitorium basierend auf den Unterrichtsmaterialien zur bevorstehenden Klausur</p>
+</header>
+
+<div class="tabs" role="tablist" id="nav"></div>
+
+<main>
+  <!-- TAB 1: Menschenbild & Ethik -->
+  <section id="t1">
+    <h2>👤 1. Menschenbild & Ethisches Dilemma (Noah)</h2>
+    <div class="k">
+      <b>Kernfrage („Was ist der Mensch?“):</b> Der Mensch wird in vier grundlegenden Dimensionen betrachtet, geprägt von anthropologischen Eigenschaften und ethischen Herausforderungen.
+    </div>
+
+    <div class="g">
+      <div class="c">
+        <div class="card-icon">📖</div>
+        <h3>Vier Dimensionen des Menschen</h3>
+        <ul>
+          <li><b>Biblisch-Schöpfung:</b> Der Mensch als von Gott gewolltes Wesen, mit unantastbarer Würde ausgestattet („Du bist gut. Genug. Gesegnet.“).</li>
+          <li><b>Theologisch:</b> Bezogen auf Gott; Schuld, Vergebung und Erlösung prägen das Dasein.</li>
+          <li><b>Philosophisch:</b> Vernunftwesen, das nach Sinn, Freiheit und Verantwortung fragt.</li>
+          <li><b>Psychologisch:</b> Seelisches Erleben, unbewusste Prozesse, Psyche und Emotionen.</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">🧩</div>
+        <h3>Anthropologische Eigenschaften</h3>
+        <ul>
+          <li><b>Mangelwesen:</b> Biologisch unfertig/instinktunsicher (nach Arnold Gehlen), auf Kultur und Handeln angewiesen.</li>
+          <li><b>Sozialwesen:</b> Auf Gemeinschaft, Empathie und Mitmenschen angewiesen.</li>
+          <li><b>Gefühlsbetont:</b> Von Emotionen, Leidenschaften und Bindungen gesteuert.</li>
+          <li><b>Rational:</b> Fähig zu logischem Denken, Reflexion und Urteilskraft.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Dilemmageschichte: „Gesetz oder Gewissen?“ (Noah)</h3>
+    <div class="c">
+      <p><b>Die Situation:</b> Noah hat wegen seiner kranken Schwester und starker häuslicher Belastung (Haushalt, Pflege) keine Zeit zum Lernen gehabt. Er braucht dringend eine 3 in der Religionsarbeit, um seine 5 in Physik auszugleichen. Während der Klausur schiebt er dem Erzähler einen Zettel zu mit der Bitte um die erste Seite zum Abschreiben.</p>
+      <ul>
+        <li><b>Konflikt (Gesetz / Regeln):</b> Schulordnung und Gesetze verbieten Schummeln. Zudem greift das 8. biblische Gebot („Du sollst nicht lügen / falsches Zeug reden“ bzw. betrügen). Lehrerin Frau Bündchen passt auf. Bei Entdeckung droht beiden die Note 6.</li>
+        <li><b>Konflikt (Gewissen / Nächstenliebe):</b> Der beste Freund will Noah in seiner Not nicht im Stich lassen. Das christliche Gebot der Nächstenliebe („Liebe deinen Nächsten wie dich selbst“) spricht für Hilfe und Beistand.</li>
+        <li><b>Langfristige Auswege (ohne Abschreiben):</b> Lerngruppe gründen, im Haushalt unterstützen, Vertrauenslehrerin einbeziehen, Gespräch mit der Lehrerin suchen, Nachhilfe organisieren.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- TAB 2: Willensfreiheit -->
+  <section id="t2">
+    <h2>🧠 2. Willensfreiheit: Naturwissenschaft vs. Theologie & Philosophie</h2>
+    <div class="tw">
+      <table>
+        <tr>
+          <th>Perspektive</th>
+          <th>Hauptaussagen & Positionen</th>
+          <th>Schlüsselbegriffe</th>
+        </tr>
+        <tr>
+          <td><b>Biologisch / Neurologisch</b></td>
+          <td>Unbewusste Hirnaktivität setzt <i>vor</i> der bewussten Entscheidung ein. Gehirnchemie und neuronale Prozesse steuern unser Tun. Der bewusste freie Wille erscheint als Illusion.</td>
+          <td><span class="tag">Determinismus</span>, <span class="tag">Unbewusste Hirnaktivität</span>, <span class="tag">Veto-Möglichkeit</span></td>
+        </tr>
+        <tr>
+          <td><b>Theologische Sicht (Luther & Augsburg. Bek.)</b></td>
+          <td>Luther unterscheidet zwischen <i>innerer Glaubensfreiheit</i> (coram Deo) und <i>äußerer Gehorsam</i> gegenüber dem Nächsten. Laut Confessio Augustana ist der freie Wille auf profane Alltagsdinge beschränkt; Erlösung und Glaube wirken allein durch den Heiligen Geist.</td>
+          <td><span class="tag">Innere Glaubensfreiheit</span>, <span class="tag">Augsburgisches Bekenntnis</span>, <span class="tag">Sola gratia</span></td>
+        </tr>
+        <tr>
+          <td><b>Philosophische Sicht</b></td>
+          <td>Menschliches Handeln stützt sich auf Vernunft und bewusste Güterabwägung. Ablehnung des absoluten biologischen Zwangs; Festhalten an persönlicher moralischer Verantwortlichkeit.</td>
+          <td><span class="tag">Vernunft</span>, <span class="tag">Güterabwägung</span>, <span class="tag">Verantwortung</span></td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="c">
+      <h3>Karikaturanalyse: „Neuronale Strippenzieher“</h3>
+      <ul>
+        <li><b>Beschreibung:</b> Ein übergroßes Gehirn fungiert als Marionettenspieler, von dem aus dünne Fäden zu den Gliedmaßen eines Menschen (im Stil des vitruvianischen Menschen) verlaufen.</li>
+        <li><b>Deutung:</b> Visualisiert die radikale biologische Fremdbestimmung des Menschen durch unbewusste Gehirnprozesse. Der freie Wille wird als bloßes Marionettenspiel entlarvt – eine visuelle Kritik an deterministischen Neurowissenschaften.</li>
+        <li><b>Rettung des freien Willens:</b> Die moderne Neurobiologie (z. B. Libet-Weiterführungen) betont die <i>Veto-Möglichkeit</i>: Menschen können unbewusst vorbereitete Handlungen aktiv stoppen und abbrechen.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- TAB 3: Gerechtigkeit -->
+  <section id="t3">
+    <h2>⚖️ 3. Gerechtigkeit: Gleichnis & Rechtfertigung bei Paulus</h2>
+    <div class="g">
+      <div class="c">
+        <div class="card-icon">📜</div>
+        <h3>Menschliche vs. Göttliche Gerechtigkeit</h3>
+        <ul>
+          <li><b>Menschliche Gerechtigkeit (Neutral):</b> Leistungsorientiert. Gutes wird belohnt, Böses bestraft. Der ältere Sohn im Gleichnis vom verlorenen Sohn empfindet dies als extrem ungerecht, da er immer gehorcht hat und keine Party bekommt.</li>
+          <li><b>Göttliche Gerechtigkeit (Parteiisch):</b> Unbedingte Barmherzigkeit. Gott stellt sich auf die Seite der Schwachen und Sündern. Der jüngere, reumütige Sohn wird gefeiert. Dies stiftet eine neue Rechtsordnung und ein persönliches Verhältnis zu Gott.</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">✝️</div>
+        <h3>Rechtfertigungsmotiv bei Paulus (Röm 8)</h3>
+        <ul>
+          <li><b>Zorn Gottes:</b> Menschen leben in Trennung und Schuld vor Gott.</li>
+          <li><b>Wende durch Jesus Christus:</b> Um Jesu Willen wird dieser Zorn grundlos in pure Gerechtigkeit und Liebe verwandelt.</li>
+          <li><b>Unbedingter Zuspruch:</b> „Nichts kann uns scheiden von der Liebe Gottes, die in Christus Jesus ist“ (Röm 8,31-39). Gerechtigkeit ist kein Verdienst, sondern ein Geschenk (Gnade).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: Menschenrechte & Würde -->
+  <section id="t4">
+    <h2>🛡️ 4. Menschenrechte & Menschenwürde (EMRK & EGMR)</h2>
+    <div class="k">
+      <b>Historischer Hintergrund:</b> Unter dem erschütternden Eindruck der Verbrechen des Zweiten Weltkriegs wurde in Europa der Europarat gegründet, um Frieden, Demokratie und Menschenrechte dauerhaft zu sichern.
+    </div>
+    <div class="g">
+      <div class="c">
+        <div class="card-icon">🏛️</div>
+        <h3>Europäische Menschenrechtskonvention (EMRK)</h3>
+        <ul>
+          <li><b>Unterzeichnung:</b> 1950 in Rom.</li>
+          <li><b>Bedeutung:</b> Das Herzstück des Europarats; garantiert zivile und politische Rechte für alle Bürgerinnen und Bürger in den Mitgliedstaaten.</li>
+          <li><b>Weltweites Unikat:</b> Die Einhaltung wird durch ein eigenes Gericht kontrolliert.</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">⚖️</div>
+        <h3>Europäischer Gerichtshof für Menschenrechte (EGMR)</h3>
+        <ul>
+          <li><b>Sitz:</b> Straßburg.</li>
+          <li><b>Individualbeschwerde:</b> Bürger können nach vollständiger Ausschöpfung aller nationalen Instanzen den EGMR anrufen, wenn Staaten ihre Konventionsrechte verletzen.</li>
+          <li><b>Rechtswirkung:</b> Urteile sind für die Staaten rechtlich bindend. Führen oft zu Änderungen nationaler Gesetze (<span class="tag">Harmonisierung des Rechts</span>).</li>
+          <li><b>Häufige Fälle:</b> Recht auf faires Verfahren, persönliche Freiheit, Folterverbot, freie Meinungsäußerung.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 5: Karteikarten -->
+  <section id="kar">
+    <h2>🃏 5. Interaktive Karteikarten</h2>
+    <p id="kinfo" class="k"></p>
+    <div class="fc" id="card" tabindex="0" role="button" aria-label="Karte umdrehen"></div>
+    <div class="row">
+      <button class="btn s" id="kp">Zurück</button>
+      <button class="btn s" id="kf">Umdrehen</button>
+      <button class="btn s" id="kn">Weiter</button>
+      <button class="btn" id="kok">Gewusst</button>
+      <button class="btn s" id="kno">Nochmal</button>
+      <button class="btn s" id="ksh">Mischen</button>
+    </div>
+  </section>
+
+  <!-- TAB 6: Quiz -->
+  <section id="qz">
+    <h2>🧠 6. Klausur-Quiz</h2>
+    <div id="qbox"></div>
+  </section>
+
+  <!-- TAB 7: Fortschritt -->
+  <section id="cl">
+    <h2>✅ 7. Kompetenz-Checkliste</h2>
+    <div class="bar"><i id="pb"></i></div>
+    <p id="pt" class="k"></p>
+    <div class="c chk" id="cbox"></div>
+    <button class="btn s" id="crs">Zurücksetzen</button>
+  </section>
+
+  <!-- TAB 8: Lerntipps -->
+  <section id="tip">
+    <h2>💡 8. Lerntipps & Klausur-Methodik</h2>
+    <div class="g">
+      <div class="c">
+        <div class="card-icon">🌙</div>
+        <h3>Vor dem Klausurabend</h3>
+        <ul>
+          <li>Nicht bis spät in die Nacht pauken; Schlaf konsolidiert das Gelernte im Langzeitgedächtnis.</li>
+          <li>Karteikarten und Checkliste einmal komplett durchgehen, um Wissenslücken zu identifizieren.</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">⚡</div>
+        <h3>Aktives Lernen</h3>
+        <ul>
+          <li>Fachbegriffe (Determinismus, Veto, Rechtfertigung, EMRK) laut erklären statt nur passiv lesen.</li>
+          <li>Dilemmata und Fallbeispiele frei in eigenen Worten durchdenken.</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">📝</div>
+        <h3>Operatoren im Fach Religion</h3>
+        <ul>
+          <li><b>Nennen/Beschreiben:</b> Sachverhalte aus dem Material präzise wiedergeben.</li>
+          <li><b>Erklären:</b> Zusammenhänge und theologische/philosophische Hintergründe aufzeigen.</li>
+          <li><b>Beurteilen/Bewerten:</b> Eigene begründete ethische Urteile unter Anwendung von Kriterien fällen.</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">⚠️</div>
+        <h3>Typische Fehler vermeiden</h3>
+        <ul>
+          <li>Theologische und naturwissenschaftliche Positionen zur Willensfreiheit nicht vermischen, sondern sauber trennen!</li>
+          <li>Bei Gerechtigkeit zwischen leistungsorientierter menschlicher und gnadenhafter göttlicher Sicht unterscheiden.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  Viel Erfolg bei der Religionsklausur! <span>✨</span>
+</footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const T=[
+  ["t1","👤 Menschenbild"],
+  ["t2","🧠 Willensfreiheit"],
+  ["t3","⚖️ Gerechtigkeit"],
+  ["t4","🛡️ Menschenrechte"],
+  ["kar","🃏 Karteikarten"],
+  ["qz","🧠 Quiz"],
+  ["cl","✅ Fortschritt"],
+  ["tip","💡 Lerntipps"]
+];
+
+const nav=$("#nav");
+T.forEach(([id,l])=>{
+  const b=document.createElement("button");
+  b.textContent=l;
+  b.className="tab";
+  b.setAttribute("role","tab");
+  b.dataset.t=id;
+  b.onclick=()=>show(id);
+  nav.append(b);
+});
+
+function show(id){
+  document.querySelectorAll("section").forEach(s=>s.classList.toggle("on",s.id===id));
+  nav.querySelectorAll("button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===id));
+  scrollTo(0,0);
+}
+show(T[0][0]);
+
+/* 20 Flashcards */
+let C=[
+  ["Was besagt die biblisch-schöpfungsgemäße Dimension des Menschen?","Der Mensch ist von Gott gewollt, erschaffen und mit unantastbarer Würde ausgestattet („Du bist gut. Genug. Gesegnet.“)."],
+  ["Welche anthropologische Eigenschaft beschreibt den Menschen nach Arnold Gehlen als biologisch unzureichend ausgestattet?","Der Mensch als Mangelwesen – er ist instinktunsicher und auf Kultur, Werkzeuge und Handeln angewiesen."],
+  ["Was zeichnet den Menschen als Sozialwesen aus?","Er ist von Natur aus auf Gemeinschaft, Kommunikation, Empathie und das Zusammenleben mit Mitmenschen angewiesen."],
+  ["Welcher ethische Konflikt prägt die Dilemmageschichte um Noah in der Klassenarbeit?","Der Konflikt zwischen Gesetz/Regeln (Schulordnung, 8. Gebot: Kein Betrug) und Gewissen/Nächstenliebe (Hilfe für den besten Freund in Not)."],
+  ["Welche wesentlichen Alternativen hat der Erzähler in Noahs Dilemma statt abzuschreiben?","Gespräch mit Lehrerin Frau Bündchen, Lerngruppe bilden, Vertrauenslehrerin einschalten oder im Haushalt unterstützen."],
+  ["Was behauptet die biologisch-neurologische Sicht bezüglich der Willensfreiheit?","Unbewusste Hirnaktivitäten setzen vor bewussten Entscheidungen ein; der freie Wille wird als vermeintliche Illusion durch Gehirnchemie gedeutet."],
+  ["Was besagt die Veto-Möglichkeit in der Hirnforschung?","Menschen können unbewusst vorbereitete Handlungsimpulse bewusst stoppen und abbrechen, was den harten Determinismus widerlegt."],
+  ["Welche Metapher nutzt die Karikatur „Neuronale Strippenzieher“?","Ein übergroßes Gehirn agiert als Marionettenspieler, dessen dünne Fäden die Gliedmaßen des Menschen steuern (symbolisiert biologische Fremdbestimmung)."],
+  ["Wie unterscheidet Martin Luther die Freiheit des Menschen?","Innere Glaubensfreiheit (coram Deo, absolut frei vor Gott durch Gnade) versus äußerer Gehorsam gegenüber dem Nächsten (irdisch-gesellschaftliche Verantwortung)."],
+  ["Was besagt das Augsburgische Bekenntnis zum freien Willen?","Der freie Wille ist auf profane Alltagsdinge beschränkt; Erlösung, Glaube und das Heil wirken ausschließlich durch den Heiligen Geist (Sola gratia)."],
+  ["Welche Kernannahme vertritt die philosophische Sicht zur Willensfreiheit?","Handeln beruht auf Vernunft und bewusster Güterabwägung; Ablehnung des reinen biologischen Zwangs und Festhalten an menschlicher Verantwortlichkeit."],
+  ["Wie unterscheidet sich menschliche Gerechtigkeit im Gleichnis vom verlorenen Sohn?","Menschliche Gerechtigkeit ist neutral und leistungsorientiert (Gutes wird belohnt, Böses bestraft; der ältere Bruder fühlt sich benachteiligt)."],
+  ["Was zeichnet göttliche Gerechtigkeit im Gleichnis aus?","Sie ist parteiisch für Schwache und Sünder, basiert auf bedingungsloser Liebe, Barmherzigkeit und Versöhnung statt auf Gegenleistung."],
+  ["Wie beschreibt der Apostel Paulus das Rechtfertigungsmotiv im Römerbrief (Röm 8)?","Menschen leben unter Gottes Zorn durch Abwendung, aber um Jesu willen wird dieser Zorn grundlos in barmherzige Gerechtigkeit und Liebe verwandelt."],
+  ["Was drückt der Satz aus: ‚Nichts kann uns scheiden von der Liebe Gottes‘?","Der bedingungslose Zuspruch von Gnade und Annahme durch Gott, unabhängig von menschlicher Leistung oder Schuld."],
+  ["Wann und wo wurde die Europäische Menschenrechtskonvention (EMRK) unterzeichnet?","1950 in Rom unter dem Eindruck der Verbrechen des Zweiten Weltkriegs durch den Europarat."],
+  ["Welche Funktion hat der Europäische Gerichtshof für Menschenrechte (EGMR)?","Er kontrolliert in Straßburg die Einhaltung der EMRK und urteilt über Menschenrechtsverletzungen in den Mitgliedstaaten."],
+  ["Was versteht man unter der Individualbeschwerde beim EGMR?","Bürgerinnen und Bürger können nach Ausschöpfung aller nationalen Rechtswege selbst den EGMR anrufen, wenn der Staat ihre Grundrechte verletzt hat."],
+  ["Welche Rechtswirkung haben EGMR-Urteile für die Mitgliedstaaten?","Sie sind politisch und rechtlich bindend; Staaten müssen oft ihre Gesetzgebung anpassen, was zu einer Harmonisierung des Rechts führt."],
+  ["Welche Grundrechte werden besonders häufig vor dem EGMR verhandelt?","Recht auf ein faires Verfahren, persönliche Freiheit, Folterverbot, Schutz der Privatsphäre und Meinungsfreiheit."]
+];
+
+let ci=0,fl=false,kn=new Set;
+function rc(){
+  const c=$("#card"),[q,a]=C[ci];
+  c.className="fc"+(fl?" back":"");
+  c.innerHTML=fl?a:q;
+  $("#kinfo").textContent=`Karte ${ci+1} von ${C.length} · Gewusst: ${kn.size}`;
+}
+const mv=d=>{ci=(ci+d+C.length)%C.length;fl=false;rc()};
+$("#card").onclick=$("#kf").onclick=()=>{fl=!fl;rc()};
+$("#card").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();fl=!fl;rc()}};
+$("#kp").onclick=()=>mv(-1);
+$("#kn").onclick=()=>mv(1);
+$("#kok").onclick=()=>{kn.add(C[ci][0]);mv(1)};
+$("#kno").onclick=()=>{kn.delete(C[ci][0]);mv(1)};
+$("#ksh").onclick=()=>{C.sort(()=>Math.random()-.5);ci=0;fl=false;rc()};
+rc();
+
+/* 10 Quiz Questions */
+const Q=[
+  [
+    "Was versteht man in der Anthropologie unter dem Menschen als „Mangelwesen“?",
+    ["Dass der Mensch von Natur aus böse ist","Dass der Mensch biologisch unfertig und instinktunsicher ist und deshalb Kultur benötigt","Dass der Mensch keine Gefühle besitzt","Dass der Mensch absolut frei von jeder Prägung ist"],
+    1,
+    "Arnold Gehen prägte den Begriff des Mangelwesens: Der Mensch ist biologisch unzureichend ausgerüstet und muss sich durch Kultur und Handeln helfen."
+  ],
+  [
+    "In Noahs Dilemmageschichte kollidieren welche beiden Prinzipien?",
+    ["Geldgier und Großzügigkeit","Gesetz/Regeln (Schulordnung & 8. Gebot) und Gewissen/Nächstenliebe","Mathematische Logik und Physik","Religionsunterricht und Sportpflicht"],
+    1,
+    "Es geht um den Konflikt zwischen dem Verbot des Abschreibens/Betrügens und der Loyalität bzw. Nächstenliebe gegenüber dem besten Freund."
+  ],
+  [
+    "Was behauptet die biologisch-neurologische Sicht über den freien Willen?",
+    ["Dass das Gehirn rein zufällig agiert","Dass unbewusste Hirnaktivitäten der bewussten Entscheidung vorausgehen und der freie Wille eine Illusion sein kann","Dass der Mensch zu 100% rational entscheidet","Dass Theologie und Neurologie exakt dasselbe aussagen"],
+    1,
+    "Neurowissenschaftliche Experimente zeigen, dass neuronale Prozesse unbewusst starten, bevor wir die bewusste Entscheidung wahrnehmen."
+  ],
+  [
+    "Was besagt die sogenannte „Veto-Möglichkeit“ in der Debatte um Willensfreiheit?",
+    ["Dass man Klausuren grundsätzlich boykottieren darf","Dass Menschen geplante unbewusste Handlungsimpulse bewusst stoppen und abbrechen können","Dass das Gehirn niemals Fehler macht","Dass Computer den Menschen steuern"],
+    1,
+    "Auch wenn neuronale Prozesse starten, kann der Mensch willentlich ein Veto einlegen und die Handlung stoppen – ein Argument gegen den harten Determinismus."
+  ],
+  [
+    "Wie charakterisiert das Augsburgische Bekenntnis (Confessio Augustana) den freien Willen?",
+    ["Der Mensch ist in allen spirituellen Dingen völlig frei","Der freie Wille ist auf profane Alltagsdinge beschränkt; Erlösung geschieht allein durch den Heiligen Geist","Der freie Wille existiert überhaupt nicht","Der Mensch rettet sich durch gute Taten"],
+    1,
+    "Nach dem Augsburgischen Bekenntnis hat der Mensch irdisch-gesellschaftliche Freiheit, aber Glaube und Erlösung wirken ausschließlich durch Gottes Gnade."
+  ],
+  [
+    "Was kritisiert die Karikatur „Neuronale Strippenzieher“?",
+    ["Die moderne Architektur von Gerichten","Die deterministischen Thesen der Hirnforschung, die den Menschen auf eine ferngesteuerte Marionette reduzieren","Die mangelnde Finanzierung von Schulen","Die antike Philosophie von Platon"],
+    1,
+    "Das übergroße Gehirn als Marionettenspieler verspottet die Reduzierung des Menschen auf biologisch ferngesteuerte Roboter."
+  ],
+  [
+    "Wie unterscheidet sich die göttliche Gerechtigkeit im Gleichnis vom verlorenen Sohn von der menschlichen?",
+    ["Göttliche Gerechtigkeit bestraft alle Sünder hart","Menschliche Gerechtigkeit ist leistungsorientiert (Gutes belohnt, Böses bestraft), während göttliche Gerechtigkeit parteiisch, barmherzig und vergebend ist","Göttliche Gerechtigkeit ignoriert die Menschen völlig","Es gibt keinen Unterschied zwischen beiden"],
+    1,
+    "Menschliche Gerechtigkeit fordert Leistung und gerechte Lohnverteilung; göttliche Gerechtigkeit schenkt Gnade und holt den Verlorenen heim."
+  ],
+  [
+    "Was besagt das Rechtfertigungsmotiv beim Apostel Paulus (Römer 8)?",
+    ["Der Mensch muss sich Gottes Liebe durch strenge Gesetzestreue verdienen","Um Jesu Willen wird der göttliche Zorn grundlos in bedingungslose Liebe und Gerechtigkeit verwandelt","Gott liebt nur die Gerechten und Reichen","Der Mensch ist völlig sich selbst überlassen"],
+    1,
+    "Paulus betont, dass nichts den Menschen von der Liebe Gottes trennen kann, da diese aus reiner Gnade geschenkt wird."
+  ],
+  [
+    "Wann und wo wurde die Europäische Menschenrechtskonvention (EMRK) unterzeichnet?",
+    ["1945 in Berlin","1950 in Rom unter dem Eindruck des Zweiten Weltkriegs","1990 in Brüssel","2001 in Straßburg"],
+    1,
+    "Die EMRK wurde 1950 vom Europarat in Rom beschlossen, um Grundrechte in Europa dauerhaft rechtlich abzusichern."
+  ],
+  [
+    "Welche Besonderheit zeichnet den Europäischen Gerichtshof für Menschenrechte (EGMR) aus?",
+    ["Er verhängt die Todesstrafe","Bürgerinnen und Bürger können nach Erschöpfung des nationalen Rechtswegs per Individualbeschwerde gegen Staaten klagen","Er ist nur für wirtschaftliche Verträge zuständig","Er wird von den Vereinten Nationen geleitet"],
+    1,
+    "Die Individualbeschwerde beim EGMR in Straßburg ist weltweit einzigartig und hat bindende Kraft für die Gesetzgebung der Mitgliedstaaten."
+  ]
+];
+
+let qi=0,qs=0;
+function rq(){
+  const b=$("#qbox");
+  if(qi>=Q.length){
+    b.innerHTML=`<div class="c"><h3>Quiz beendet! Ergebnis: ${qs} von ${Q.length} Punkten</h3><p>${qs>=Q.length*0.8?"Exzellent! Du bist bestens für die Klausur gerüstet.":"Wiederhole die Schwerpunkte in den Tabs, um letzte Unklarheiten zu beseitigen."}</p><button class="btn" id="qr">Quiz neu starten</button></div>`;
+    $("#qr").onclick=()=>{qi=qs=0;rq()};
+    return;
+  }
+  const [q,o,c,e]=Q[qi];
+  b.innerHTML=`<div class="bar"><i style="width:${qi/Q.length*100}%"></i></div><div class="c"><p><b>Frage ${qi+1}/${Q.length}:</b> ${q}</p>${o.map((t,i)=>`<button class="opt" data-i="${i}">${t}</button>`).join("")}<div id="fb"></div></div>`;
+  b.querySelectorAll(".opt").forEach(x=>x.onclick=()=>{
+    const i=+x.dataset.i;
+    b.querySelectorAll(".opt").forEach(y=>{y.disabled=true;if(+y.dataset.i===c)y.classList.add("ok")});
+    if(i===c)qs++;else x.classList.add("no");
+    $("#fb").innerHTML=`<div class="k">${i===c?"Richtig! ":"Leider falsch. "}${e}</div><button class="btn" id="qn" style="margin-top:12px">Nächste Frage</button>`;
+    $("#qn").onclick=()=>{qi++;rq()};
+  });
+}
+rq();
+
+/* 15 Checklist Items */
+const L=[
+  "Die vier Dimensionen des Menschen (biblisch, theologisch, philosophisch, psychologisch) erklären können",
+  "Die anthropologischen Eigenschaften (Mangelwesen, Sozialwesen, gefühlsbetont, rational) erläutern können",
+  "Das ethische Dilemma in Noahs Geschichte analysieren und verschiedene Handlungsoptionen abwägen",
+  "Das Verhältnis von Gesetz/Regeln und Gewissen/Nächstenliebe an Beispielen diskutieren",
+  "Die biologisch-neurologische Sicht auf die Willensfreiheit (Determinismus, unbewusste Hirnaktivität) beschreiben",
+  "Die Veto-Möglichkeit als Gegenargument zum harten Determinismus erklären",
+  "Die Karikatur „Neuronale Strippenzieher“ beschreiben und deuten",
+  "Luthers Unterscheidung zwischen innerer Glaubensfreiheit und äußerem Gehorsam erläutern",
+  "Die Aussagen des Augsburgischen Bekenntnisses zum freien Willen und zur Erlösung wiedergeben",
+  "Die philosophische Sichtweise (Vernunft und Verantwortlichkeit) darlegen",
+  "Den Unterschied zwischen menschlicher (neutraler) und göttlicher (parteiischer) Gerechtigkeit am Gleichnis erklären",
+  "Das Rechtfertigungsmotiv bei Paulus (Römer 8) erklären und anwenden",
+  "Den historischen Hintergrund und die Bedeutung der Europäischen Menschenrechtskonvention (EMRK) kennen",
+  "Die Funktion des Europäischen Gerichtshofs für Menschenrechte (EGMR) und die Individualbeschwerde erklären",
+  "Die Operatoren für das Fach Religion (nennen, erklären, beurteilen) zielgerichtet in der Klausur anwenden"
+];
+
+let ck={};
+try{ck=JSON.parse(localStorage.getItem("reli_klausur_chk")||"{}")}catch(e){}
+function rk(){
+  $("#cbox").innerHTML=L.map((t,i)=>`<label><input type="checkbox" data-i="${i}"${ck[i]?" checked":""}><span>${t}</span></label>`).join("");
+  $("#cbox").querySelectorAll("input").forEach(x=>x.onchange=()=>{
+    ck[x.dataset.i]=x.checked;
+    try{localStorage.setItem("reli_klausur_chk",JSON.stringify(ck))}catch(e){}
+    up();
+  });
+  up();
+}
+function up(){
+  const n=L.filter((_,i)=>ck[i]).length;
+  $("#pb").style.width=(n/L.length*100)+"%";
+  $("#pt").textContent=`${n} von ${L.length} Kompetenzen abgehakt (${Math.round(n/L.length*100)}%) – ${n===L.length?"Perfekt vorbereitet! 🌟":"Bleib dran, du schaffst das!"}`;
+}
+$("#crs").onclick=()=>{ck={};try{localStorage.removeItem("reli_klausur_chk")}catch(e){}rk()};
+rk();
+</script>
+</body>
+</html>
