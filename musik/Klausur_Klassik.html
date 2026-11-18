@@ -52,7 +52,14 @@ th{background:rgba(232,168,56,.1);color:var(--a1);font-weight:600}tr:last-child 
 select{font:inherit;padding:8px 10px;border-radius:8px;border:1px solid var(--bd);background:var(--sf);color:var(--tx)}small{color:var(--mu)}
 .hb-card{background:var(--cd);border:1px solid var(--bd);border-radius:16px;padding:20px 24px;margin:14px 0;transition:border-color .2s}.hb-card:hover{border-color:rgba(232,168,56,.35)}
 .hb-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px}
-audio{width:100%;height:42px;border-radius:10px;margin:4px 0 8px;color-scheme:dark}
+/* Custom Audio Player ohne Gesamtlänge / Restzeit */
+.c-player{display:flex;align-items:center;gap:12px;background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:10px 14px;margin:4px 0 8px}
+.c-play{width:38px;height:38px;border-radius:50%;border:0;background:var(--a1);color:#0f0e17;font-size:15px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:filter .2s}
+.c-play:hover{filter:brightness(1.12)}
+.c-time{font-variant-numeric:tabular-nums;font-size:13px;font-weight:600;color:var(--a2);min-width:44px}
+.c-seek{flex:1;accent-color:var(--a1);cursor:pointer;height:6px;border-radius:99px}
+.c-mute{background:transparent;border:1px solid var(--bd);color:var(--mu);border-radius:8px;padding:5px 9px;font-size:13px;cursor:pointer;transition:all .2s}
+.c-mute:hover{border-color:var(--a1);color:var(--a1)}
 .hb-err{display:none;color:var(--a3);font-size:12.5px;margin:4px 0 8px}
 .hb-sol{display:none;background:rgba(78,205,196,.12);border:1px solid rgba(78,205,196,.35);border-left:4px solid var(--a2);border-radius:12px;padding:14px 18px;margin-top:12px;animation:fi .25s ease}
 .hb-sol.open{display:block}
@@ -65,7 +72,7 @@ footer{text-align:center;padding-top:40px;padding-bottom:32px;color:var(--mu);fo
 <header>
   <div class="badge">Musik · Klasse 12 (Grundkurs) · Klausurvorbereitung</div>
   <h1>Wiener Klassik, Oper &amp; Parameter</h1>
-  <p>Interaktive Lernübersicht zu Chor.com, Wiener Klassik, Beethovens 5. Sinfonie, Operngeschichte, Parametern und Hörbeispielen</p>
+  <p>Interaktive Lernübersicht zu Chor.com, Wiener Klassik, Beethovens 5. Sinfonie, Operngeschichte, Don Giovanni, Parametern und Hörbeispielen</p>
 </header>
 
 <div class="tabs" role="tablist" id="nav"></div>
@@ -470,6 +477,35 @@ footer{text-align:center;padding-top:40px;padding-bottom:32px;color:var(--mu);fo
     </div>
   </section>
 
+  <!-- TAB 5: DON GIOVANNI -->
+  <section id="dg">
+    <h2>Wolfgang Amadeus Mozart: Don Giovanni (Handlung)</h2>
+    <div class="k">
+      <b>Don Giovanni</b> (Uraufführung 1787 in Prag) verbindet als <i>Dramma giocoso</i> Elemente der ernsten (Opera seria) und heiteren Oper (Opera buffa). Hier ist die kompakte Handlung für deine Klausurvorbereitung:
+    </div>
+    <div class="g">
+      <div class="c">
+        <div class="card-icon">1️⃣</div>
+        <h3>1. Akt</h3>
+        <ul>
+          <li><b>Tötung des Komtur:</b> Don Giovanni dringt nachts bei Donna Anna ein. Der herbeieilende Komtur fordert ihn zum Duell und wird von Don Giovanni getötet. Donna Anna und ihr Verlobter Don Ottavio schwören Rache.</li>
+          <li><b>Die Registerarie:</b> Don Giovanni trifft auf seine verlassene Ex-Geliebte Donna Elvira. Diener Leporello hält sie mit der berühmten „Registerarie“ hin, die seine zahllosen Liebesaffären auflistet.</li>
+          <li><b>Verführungsversuch:</b> Auf einer Bauernhochzeit will Don Giovanni die Braut Zerlina verführen (Eheversprechen), wird jedoch von Donna Elvira gestoppt.</li>
+          <li><b>Maskenball & Enttarnung:</b> Beim anschließenden Schlossball maskieren sich Donna Anna, Donna Elvira und Don Ottavio. Don Giovanni versucht Zerlina zu entführen, wird aber von den Gästen und den drei Masken enttarnt und muss fliehen.</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">2️⃣</div>
+        <h3>2. Akt</h3>
+        <ul>
+          <li><b>Verwechslung & Prügel:</b> Don Giovanni tauscht mit Leporello den Mantel, um Donna Elviras Zofe zu umbenennen. Masetto (Zerlinas Bräutigam) will Don Giovanni bestrafen, wird von diesem aber verprügelt. Leporello (im Mantel) wird derweil von den anderen als angeblicher Don Giovanni gestellt, kann aber entkommen.</li>
+          <li><b>Friedhof & Einladung:</b> Don Giovanni und Leporello treffen auf einem Friedhof auf die Statue des Komtur. Übermütig lädt Don Giovanni die Statue zum Essen ein.</li>
+          <li><b>Höllenfahrt:</b> Die steinerne Statue des Komtur erscheint beim Abendessen als Gast und fordert Don Giovanni zur Reue auf. Da dieser sich starrsinnig weigert, wird er von Flammen in die Hölle gerissen.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <!-- TAB 5: MUSIKALISCHE PARAMETER (RECHERCHIERT & ERGÄNZT) -->
   <section id="parameter">
     <h2>Die 5 wichtigsten Parameter in der Musik</h2>
@@ -530,7 +566,7 @@ footer{text-align:center;padding-top:40px;padding-bottom:32px;color:var(--mu);fo
   <section id="hoer">
     <h2>Hörbeispiele – Klausurtraining</h2>
     <div class="k">
-      <b>Hörtraining:</b> Höre dir die Ausschnitte an und versuche, den genauen <b>Werktitel</b> und den <b>Komponisten</b> ohne Nachsehen zu bestimmen. Nutze den <b>Shuffle-Modus</b>, damit du dir nicht die Reihenfolge von 1 bis 12 merkst!
+      <b>Hörtraining:</b> Höre dir die Ausschnitte an und versuche, den genauen <b>Werktitel</b> und den <b>Komponisten</b> ohne Nachsehen zu bestimmen. Nutze den <b>Shuffle-Modus</b>, damit du dir nicht die Reihenfolge von 1 bis 12 merkst! Die Gesamtlänge bzw. verbleibende Spielzeit ist ausgeblendet, damit du dich nicht an der Trackdauer orientieren kannst.
     </div>
     <div class="row">
       <button class="btn" id="hb-sh">🔀 Shuffle-Modus (Zufällig mischen)</button>
@@ -625,6 +661,7 @@ const T=[
   ["klassik","🏛️ Wiener Klassik"],
   ["beethoven","🎼 SHF & Beethoven 5"],
   ["oper","🎭 Operngeschichte"],
+  ["dg","🎬 Don Giovanni"],
   ["parameter","🎚️ Parameter"],
   ["hoer","🎧 Hörbeispiele"],
   ["kar","🃏 Karteikarten"],
@@ -667,6 +704,13 @@ const HB_ORIG=[
 let hbList=[...HB_ORIG];
 let hbShuffled=false;
 
+function fmtTime(sec){
+  if(!isFinite(sec)||sec<0) return "0:00";
+  const m=Math.floor(sec/60);
+  const s=Math.floor(sec%60);
+  return m+":"+(s<10?"0":"")+s;
+}
+
 function renderHB(){
   const box=$("#hb-list");
   $("#hb-status").innerHTML=hbShuffled
@@ -681,12 +725,17 @@ function renderHB(){
         </div>
         <button class="btn s hb-toggle" data-idx="${idx}">👁️ Lösung anzeigen</button>
       </div>
-      <audio controls preload="metadata">
+      <audio preload="metadata">
         <source src="${item.file}" type="audio/mpeg">
         <source src="./${item.file}" type="audio/mpeg">
         <source src="/${item.file}" type="audio/mpeg">
-        Dein Browser unterstützt das Audio-Element nicht.
       </audio>
+      <div class="c-player">
+        <button class="c-play" type="button" aria-label="Abspielen oder Pausieren">▶</button>
+        <span class="c-time" title="Bereits gespielte Zeit">0:00</span>
+        <input class="c-seek" type="range" min="0" max="1000" value="0" aria-label="Position im Track">
+        <button class="c-mute" type="button" aria-label="Ton an/aus">🔊</button>
+      </div>
       <div class="hb-err">⚠️ Audiodatei konnte nicht geladen werden (<code>${item.file}</code>). Bitte sicherstellen, dass der Ordner <b>HB</b> im selben Verzeichnis wie diese HTML-Datei liegt.</div>
       <div class="hb-sol" id="hb-sol-${idx}">
         <p style="margin:0;color:var(--tx)"><b>Werktitel:</b> ${item.title}</p>
@@ -695,16 +744,62 @@ function renderHB(){
     </div>
   `).join("");
 
-  box.querySelectorAll("audio").forEach(aud=>{
+  const allAudios=[...box.querySelectorAll("audio")];
+  box.querySelectorAll(".hb-card").forEach(card=>{
+    const aud=card.querySelector("audio");
+    const playBtn=card.querySelector(".c-play");
+    const timeEl=card.querySelector(".c-time");
+    const seekEl=card.querySelector(".c-seek");
+    const muteBtn=card.querySelector(".c-mute");
+    let seeking=false;
+
+    playBtn.onclick=()=>{
+      if(aud.paused){
+        aud.play().catch(()=>{
+          const errBox=card.querySelector(".hb-err");
+          if(errBox) errBox.style.display="block";
+        });
+      }else{
+        aud.pause();
+      }
+    };
+
     aud.addEventListener("play",()=>{
-      box.querySelectorAll("audio").forEach(other=>{
-        if(other!==aud) other.pause();
-      });
+      allAudios.forEach(other=>{if(other!==aud) other.pause();});
+      playBtn.textContent="⏸";
     });
+    aud.addEventListener("pause",()=>{playBtn.textContent="▶";});
+    aud.addEventListener("ended",()=>{playBtn.textContent="▶";seekEl.value=0;timeEl.textContent="0:00";});
+
+    aud.addEventListener("timeupdate",()=>{
+      timeEl.textContent=fmtTime(aud.currentTime);
+      if(!seeking && isFinite(aud.duration) && aud.duration>0){
+        seekEl.value=Math.round((aud.currentTime/aud.duration)*1000);
+      }
+    });
+
+    seekEl.addEventListener("input",()=>{
+      seeking=true;
+      if(isFinite(aud.duration) && aud.duration>0){
+        timeEl.textContent=fmtTime((seekEl.value/1000)*aud.duration);
+      }
+    });
+    seekEl.addEventListener("change",()=>{
+      if(isFinite(aud.duration) && aud.duration>0){
+        aud.currentTime=(seekEl.value/1000)*aud.duration;
+      }
+      seeking=false;
+    });
+
+    muteBtn.onclick=()=>{
+      aud.muted=!aud.muted;
+      muteBtn.textContent=aud.muted?"🔇":"🔊";
+    };
+
     const lastSrc=aud.querySelector("source:last-of-type");
     if(lastSrc){
       lastSrc.addEventListener("error",()=>{
-        const errBox=aud.parentElement.querySelector(".hb-err");
+        const errBox=card.querySelector(".hb-err");
         if(errBox) errBox.style.display="block";
       });
     }
@@ -764,7 +859,8 @@ let C=[
   ["Was beschreibt der Parameter „Dynamik“ und wie hört man ihn heraus?","Die <b>Lautstärke</b> und ihre Veränderungen (<i>pp, p, mf, f, ff</i> sowie <i>crescendo</i>/<i>decrescendo</i>). Man hört sie an Lautstärkekontrasten zwischen leisen, zarten Passagen und wuchtigen Tutti-Stellen."],
   ["Was beschreibt der Parameter „Rhythmik & Metrum“?","Die <b>zeitliche Ordnung</b> der Töne: <b>Metrum</b> (regelmäßiger Grundpuls/Takt wie 2/4 oder 3/4) und <b>Rhythmus</b> (konkrete Abfolge kurzer/langer Notenwerte, z. B. Klopfmotiv oder Synkopen)."],
   ["Woran erkennt man den Parameter „Harmonik“ beim Hören?","Am Zusammenklang und der emotionalen Färbung: <b>Dur</b> (hell, strahlend) vs. <b>Moll</b> (dunkel, ernst) sowie <b>Konsonanz</b> (entspannt) vs. <b>Dissonanz</b> (spannungsvoll/reibend)."],
-  ["Was umfasst der Parameter „Klangfarbe & Instrumentation“?","Den charakteristischen Klang der beteiligten <b>Instrumente/Stimmen</b> (z. B. Streicher vs. Hörner/Oboe) sowie Spielweisen wie <i>legato</i> (gebunden) oder <i>staccato</i> (kurz)."]
+  ["Was umfasst der Parameter „Klangfarbe & Instrumentation“?","Den charakteristischen Klang der beteiligten <b>Instrumente/Stimmen</b> (z. B. Streicher vs. Hörner/Oboe) sowie Spielweisen wie <i>legato</i> (gebunden) oder <i>staccato</i> (kurz)."],
+  ["Wie endet Mozarts Oper „Don Giovanni“ im 2. Akt?","Die Statue des Komtur erscheint als steinerner Gast zum Essen, fordert Don Giovanni zur Reue auf und wird, da dieser sich weigert, Zeuge, wie Don Giovanni von Flammen verschlungen wird."]
 ];
 let ci=0,fl=false,kn=new Set;
 function rc(){
@@ -832,6 +928,7 @@ const L=[
   "Beethovens Biografie (Persönlichkeit, Ertaubung, Heiligenstädter Testament) mit den fünf Deutungen seiner 5. Sinfonie verknüpfen",
   "Den 1. Satz von Beethovens 5. Sinfonie (Kopfmotiv, Kontrast Thema 1 vs. Thema 2, Oboensolo in der Reprise) sowie den Charakter der Sätze 2–4 beschreiben",
   "Die Entwicklung der Oper von der Antike über Barock (Monteverdi, Opera seria/buffa) und Klassik (Gluck, Mozart) bis ins 19. (Verdi, Wagners Musikdrama) und 20. Jh. nachzeichnen",
+  "Die grobe Handlung des 1. und 2. Akts von Mozarts Oper „Don Giovanni“ wiedergeben",
   "Die 5 wichtigsten musikalischen Parameter (Dynamik, Rhythmik/Metrum, Melodik, Harmonik, Klangfarbe) definieren und in Hörbeispielen sicher erkennen",
   "Alle 12 Pflicht-Hörbeispiele von Haydn, Mozart und Beethoven im Shuffle-Modus sicher mit genauem Werktitel und Komponist erkennen"
 ];
