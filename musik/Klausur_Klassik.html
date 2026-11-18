@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Musik Klausurvorbereitung – Wiener Klassik, Oper & Chor.com</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#0f0e17;--sf:#1a1928;--cd:#22213a;--a1:#e8a838;--a2:#4ecdc4;--a3:#ff6b6b;--a4:#a8dadc;--tx:#fffffe;--mu:#a7a9be;--bd:rgba(255,255,255,.07);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.6 "DM Sans",system-ui,sans-serif;min-height:100vh;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse 80% 50% at 20% 10%,rgba(232,168,56,.08),transparent 60%),radial-gradient(ellipse 60% 40% at 80% 80%,rgba(78,205,196,.07),transparent 60%);pointer-events:none;z-index:0}
+header,.tabs,main,footer{position:relative;z-index:1;max-width:1100px;margin-left:auto;margin-right:auto;padding-left:24px;padding-right:24px}
+header{text-align:center;padding-top:48px;padding-bottom:32px;border-bottom:1px solid var(--bd)}
+.badge{display:inline-block;background:rgba(232,168,56,.15);border:1px solid rgba(232,168,56,.4);color:var(--a1);font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:6px 16px;border-radius:20px;margin-bottom:20px}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(32px,5vw,56px);font-weight:900;margin-bottom:12px;background:linear-gradient(135deg,#fffffe,var(--a1));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+header p{color:var(--mu);margin:0}
+h2{font-size:22px;font-weight:700;margin:1.6em 0 20px;display:flex;align-items:center;gap:12px}h2::after{content:"";flex:1;height:1px;background:var(--bd)}
+section>h2:first-child{margin-top:0}h3{font-size:17px;font-weight:700;color:var(--tx)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:28px;margin-bottom:32px}
+.tab{padding:10px 18px;border-radius:10px;border:1px solid var(--bd);background:var(--sf);color:var(--mu);font:500 13px "DM Sans",sans-serif;cursor:pointer;transition:all .2s}
+.tab:hover{border-color:var(--a1);color:var(--a1)}.tab[aria-selected=true]{background:var(--a1);border-color:var(--a1);color:#0f0e17;font-weight:600}
+button:focus-visible,input:focus-visible,select:focus-visible,.fc:focus-visible,a:focus-visible{outline:3px solid var(--a2);outline-offset:2px}
+main{padding-bottom:16px}section{display:none}section.on{display:block;animation:fi .4s ease}
+@keyframes fi{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+p{color:var(--mu);font-size:14px;line-height:1.7;margin:.4em 0}b,strong{color:var(--tx)}
+a.ext{color:var(--a2);text-decoration:none;font-weight:600;border-bottom:1px dashed var(--a2);transition:all .2s}
+a.ext:hover{color:var(--a1);border-bottom-color:var(--a1)}
+.c{background:var(--cd);border:1px solid var(--bd);border-radius:16px;padding:24px;margin:14px 0;transition:transform .2s,border-color .2s}.c:hover{border-color:rgba(255,255,255,.15)}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:14px 0}.g .c{margin:0}.g .c:hover{transform:translateY(-3px)}
+.card-icon{font-size:28px;margin-bottom:12px}
+.k{background:var(--cd);border:1px solid rgba(232,168,56,.3);border-left:4px solid var(--a1);border-radius:12px;padding:18px 22px;margin:14px 0;color:var(--mu);font-size:14px;line-height:1.7}
+.w{background:rgba(255,107,107,.1);border:1px solid rgba(255,107,107,.3);border-left:4px solid var(--a3);border-radius:12px;padding:14px 18px;margin:14px 0;color:var(--mu);font-size:13.5px}
+ul{list-style:none;padding:0;margin:.3em 0}ul li{position:relative;padding:6px 0 6px 22px;color:var(--mu);font-size:13.5px;line-height:1.55;border-bottom:1px solid var(--bd)}
+ul li:last-child{border-bottom:0}ul li::before{content:"→";position:absolute;left:0;color:var(--a1)}li ul{margin-top:4px}li ul li{border:0;padding-top:3px;padding-bottom:3px}
+ol{padding-left:1.4em;margin:.4em 0}ol li{color:var(--mu);font-size:13.5px;padding:5px 0 5px 6px}ol li::marker{color:var(--a1);font-weight:700}
+.tag{display:inline-block;background:rgba(232,168,56,.2);color:var(--a1);border-radius:6px;padding:3px 10px;font-weight:600;font-size:12px;letter-spacing:.5px}
+.tw{background:var(--cd);border:1px solid var(--bd);border-radius:16px;overflow-x:auto;margin:14px 0}table{border-collapse:collapse;width:100%;min-width:480px}
+th,td{padding:12px 18px;text-align:left;vertical-align:top;border-bottom:1px solid var(--bd);font-size:13.5px;color:var(--mu)}
+th{background:rgba(232,168,56,.1);color:var(--a1);font-weight:600}tr:last-child td{border-bottom:0}td:first-child{color:var(--tx);font-weight:500}
+.c .tw{background:var(--sf)}.pn td,.pn th{text-align:center;min-width:70px;border:1px solid var(--bd)}.pn td:first-child{font-weight:400}
+.btn{border:0;background:var(--a1);color:#0f0e17;border-radius:10px;padding:10px 18px;font:600 13px "DM Sans",sans-serif;cursor:pointer;transition:all .2s;display:inline-block;text-decoration:none}.btn:hover{filter:brightness(1.1)}
+.btn.s{background:var(--sf);color:var(--mu);border:1px solid var(--bd)}.btn.s:hover{border-color:var(--a1);color:var(--a1)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0}
+.fc{min-height:220px;display:flex;align-items:center;justify-content:center;text-align:center;font:700 22px/1.4 "Playfair Display",Georgia,serif;cursor:pointer;background:var(--cd);border:1px solid rgba(232,168,56,.4);box-shadow:0 0 40px rgba(232,168,56,.08);border-radius:20px;padding:28px;user-select:none;transition:all .2s}
+.fc.back{background:linear-gradient(135deg,var(--a1),#f0c36a);color:#0f0e17;font:500 17px/1.6 "DM Sans",sans-serif}
+.bar{height:10px;background:var(--sf);border:1px solid var(--bd);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--a1),var(--a2));width:0;transition:width .3s}
+.opt{display:block;width:100%;text-align:left;margin:10px 0;border:1px solid var(--bd);background:var(--sf);color:var(--mu);border-radius:10px;padding:12px 16px;font:13.5px "DM Sans",sans-serif;cursor:pointer;transition:all .2s}
+.opt:hover:not(:disabled){border-color:var(--a1);color:var(--tx)}.opt.ok{background:rgba(78,205,196,.15);border-color:var(--a2);color:var(--a2)}.opt.no{background:rgba(255,107,107,.15);border-color:var(--a3);color:var(--a3)}
+.chk label{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--bd);cursor:pointer;color:var(--mu);font-size:14px}.chk label:last-child{border:0}.chk label:hover{color:var(--tx)}.chk input{width:20px;height:20px;margin-top:1px;accent-color:var(--a2)}
+select{font:inherit;padding:8px 10px;border-radius:8px;border:1px solid var(--bd);background:var(--sf);color:var(--tx)}small{color:var(--mu)}
+.hb-card{background:var(--cd);border:1px solid var(--bd);border-radius:16px;padding:20px 24px;margin:14px 0;transition:border-color .2s}.hb-card:hover{border-color:rgba(232,168,56,.35)}
+.hb-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px}
+audio{width:100%;height:42px;border-radius:10px;margin:4px 0 8px;color-scheme:dark}
+.hb-err{display:none;color:var(--a3);font-size:12.5px;margin:4px 0 8px}
+.hb-sol{display:none;background:rgba(78,205,196,.12);border:1px solid rgba(78,205,196,.35);border-left:4px solid var(--a2);border-radius:12px;padding:14px 18px;margin-top:12px;animation:fi .25s ease}
+.hb-sol.open{display:block}
+footer{text-align:center;padding-top:40px;padding-bottom:32px;color:var(--mu);font-size:12px;border-top:1px solid var(--bd);margin-top:60px}footer span{color:var(--a1)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="badge">Musik · Klasse 12 (Grundkurs) · Klausurvorbereitung</div>
+  <h1>Wiener Klassik, Oper &amp; Parameter</h1>
+  <p>Interaktive Lernübersicht zu Chor.com, Wiener Klassik, Beethovens 5. Sinfonie, Operngeschichte, Parametern und Hörbeispielen</p>
+</header>
+
+<div class="tabs" role="tablist" id="nav"></div>
+
+<main>
+  <!-- TAB 1: CHOR.COM -->
+  <section id="chor">
+    <h2>Chor.com – Vokalmusik am Puls der Zeit</h2>
+    <div class="k">
+      <b>chor.com:</b> Internationales Chortreffen und Branchentreff speziell für Vokalmusik (seit <b>2011</b>, erstes Mal in <b>Leipzig</b>). Ziel ist es, die Vielfalt und Zukunft der Chormusik abzubilden. Motto: <b>„Building Bridges“</b>.<br><br>
+      🔗 <b>Offizielle Website:</b> <a href="https://www.chor.com/" target="_blank" rel="noopener noreferrer" class="ext">https://www.chor.com/</a> (Deutscher Chorverband)
+    </div>
+
+    <h3>Aktuelle Fragestellungen &amp; Entwicklungstendenzen zeitgemäßer Vokalmusik</h3>
+    <div class="g">
+      <div class="c">
+        <div class="card-icon">🧒</div>
+        <h3>Chor und Kinder &amp; Kinderschutz</h3>
+        <ul>
+          <li><b>Kinderchöre:</b> Abenteuermusicals etc. als altersgerechte Formate.</li>
+          <li><b>Kinderschutz:</b> Sensible Liedauswahl ohne Stereotype im Text.</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">🏛️</div>
+        <h3>Chor und Demokratie</h3>
+        <ul>
+          <li>Spannungsfeld: Neutraler Raum vs. Pflicht zur Gesellschaftsspiegelung durch Repertoire und Konzerttätigkeit?</li>
+          <li>Grundverständnis: Der Chor ist selbst eine gelebte Gemeinschaft aus gleichwertigen Individuen.</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">🤟</div>
+        <h3>Chor und Inklusion</h3>
+        <ul>
+          <li>Barrierefreie Chorkultur, u. a. durch aktive Nutzung von <b>Gebärdensprache</b>.</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">📜</div>
+        <h3>Chor und Geschichte</h3>
+        <ul>
+          <li>Historische Aufarbeitung: z. B. <b>Lieder aus Sachsenhausen</b>.</li>
+          <li><b>Repertoire im Spiegel der Zeit:</b> Bei der Aufführung problematische Texte oder Kontexte transparent kenntlich machen.</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">🕊️</div>
+        <h3>Chor und Religion</h3>
+        <ul>
+          <li>Interreligiöser Dialog durch Musik: z. B. Aufführung einer <b>religionsübergreifenden Kantate</b>.</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">🩺</div>
+        <h3>Chor, Gesundheit &amp; Altern</h3>
+        <ul>
+          <li><b>Gesundheit:</b> Logopädie im Chor; Singen als wichtige Ressource mentaler Gesundheit.</li>
+          <li><b>Altern:</b> Elementare Musikpädagogik für Erwachsene; gezielte Chorarbeit <b>Ü70</b>.</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">🌍</div>
+        <h3>Chor interkulturell</h3>
+        <ul>
+          <li>Globale Vernetzung und kulturelle Vielfalt: z. B. <b>„Chor zur Welt“</b> der Elbphilharmonie Hamburg.</li>
+        </ul>
+        <div class="w" style="margin-top:10px;margin-bottom:0;font-size:12px;">Hinweis zum Skript: Im PDF steht „interlektuell“ – gemeint ist fachlich <b>interkulturell</b> (passend zum Projekt „Chor zur Welt“).</div>
+      </div>
+      <div class="c">
+        <div class="card-icon">🎛️</div>
+        <h3>Gesang interdisziplinär</h3>
+        <ul>
+          <li>Grenzüberschreitung zu anderen Künsten: Klang zu Bild.</li>
+          <li>Mix analoger und digitaler Klangquellen sowie Verbindung von Klang und Performance.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2: WIENER KLASSIK -->
+  <section id="klassik">
+    <h2>Die Wiener Klassik (1760–1820)</h2>
+    <div class="k">
+      <b>Begriff „klassisch“:</b> Rückblickend als <b>„formvollendet, erstrangig, mustergültig“</b> gemeint. Die Wiener Klassik (Hochklassik) bezeichnet die Epoche zwischen <b>1760 und 1820</b>.
+    </div>
+
+    <div class="g">
+      <div class="c">
+        <div class="card-icon">⚖️</div>
+        <h3>Historisch-gesellschaftlicher Hintergrund</h3>
+        <ul>
+          <li>Französische Revolution (1789) und Gedankengut der <b>Aufklärung</b>.</li>
+          <li><b>Säkularisierung</b> und Erstarkung des Bürgertums.</li>
+          <li>Weitere Etablierung des Berufsmusikertums.</li>
+          <li>Entstehung eines <b>„freien Marktes“</b> für Komponisten und ihre Werke.</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">🎼</div>
+        <h3>Charakteristika der Wiener Klassik</h3>
+        <ul>
+          <li><b>Stil:</b> Natürlichkeit, Klarheit, Ausgewogenheit zwischen Gefühl und Verstand sowie Inhalt und Form.</li>
+          <li><b>Melodik:</b> Aufwertung der Melodik (leicht singbare Melodien, teilweise aus Volksmusik übernommen).</li>
+          <li><b>Formprinzipien:</b> Motiv und Thema als wichtigstes musikalisches Material (→ <b>motivisch-thematische Arbeit</b> → <b>Sonatenhauptsatzform</b>).</li>
+          <li><b>Übersichtlichkeit:</b> Klare formale Anlage (8-taktige Abfolgen; Verwendung von Lied-, Rondo- und Menuettform).</li>
+          <li><b>Gestaltung:</b> Variation und Imitation als beliebte Gestaltungsprinzipien; weitere Aufwertung der Instrumentalmusik.</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">🎹</div>
+        <h3>Hauptvertreter (Jahreszahlen lernen!)</h3>
+        <ul>
+          <li><b>Joseph Haydn (1732–1809):</b> angestellt (lange am Hof Esterházy).</li>
+          <li><b>Wolfgang Amadeus Mozart (1756–1791):</b> erst angestellt, dann freischaffend.</li>
+          <li><b>Ludwig van Beethoven (1770–1827):</b> freischaffend; löst sich zunehmend von strengen klassischen Formen und kreiert Einzellösungen.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Wichtige Gattungen der Wiener Klassik</h3>
+    <div class="tw">
+      <table>
+        <tr>
+          <th>Gattung</th>
+          <th>Merkmale &amp; Besetzung</th>
+          <th>Bekannte Beispiele</th>
+        </tr>
+        <tr>
+          <td><b>Sonate</b></td>
+          <td>Meist drei- oder viersätziges zyklisches Instrumentalwerk für ein oder wenige Instrumente (meist Klavier oder Melodieinstrument + Klavier); 1. Satz in Sonatenhauptsatzform.</td>
+          <td>Beethoven: 32 Klaviersonaten (z. B. <i>„Mondscheinsonate“</i>, <i>„Appassionata“</i>, <i>„Pathétique“</i>)</td>
+        </tr>
+        <tr>
+          <td><b>Sinfonie</b></td>
+          <td>Meist drei- bzw. viersätziges, großes zyklisches Orchesterwerk mit sonatenähnlichem Aufbau.</td>
+          <td>Haydn: 108 Sinfonien (<i>„Sinfonie mit dem Paukenschlag“</i>)<br>Mozart: 41 Sinfonien (<i>„Jupitersinfonie“</i>)<br>Beethoven: 9 Sinfonien (3. <i>„Eroica“</i>, 5. <i>„Schicksalssinfonie“</i>, 6. <i>„Pastorale“</i>, 9. mit Schlusschor <i>„Ode an die Freude“</i>)</td>
+        </tr>
+        <tr>
+          <td><b>Solokonzert</b></td>
+          <td>Meist dreisätzige Komposition für einen Instrumentalsolisten und (Kammer-)Orchester.</td>
+          <td>Klavier-, Violin- und Bläserkonzerte von Mozart &amp; Beethoven</td>
+        </tr>
+        <tr>
+          <td><b>Streichquartett</b></td>
+          <td>Kammermusikalische Komposition für <b>zwei Violinen, Bratsche und Cello</b> in Sonatenform.</td>
+          <td>Haydn (Begründer der klassischen Form), Mozart, Beethoven</td>
+        </tr>
+        <tr>
+          <td><b>Oper &amp; Singspiel</b></td>
+          <td>Bühnenwerk mit Orchester; das deutsche <b>Singspiel</b> ist eine heitere Operngattung mit gesprochenen Dialogen.</td>
+          <td>Mozart: <i>„Die Zauberflöte“</i> (Singspiel), <i>„Don Giovanni“</i> (Opera buffa)</td>
+        </tr>
+      </table>
+    </div>
+    <div class="w">Ergänzung (Hinweis zur Werkzahl): Im Unterrichtsmaterial steht „Haydn: 108 Sinfonien“ (inklusive früher und verschollener/zugeschriebener Werke; in der Musikwissenschaft werden heute meist 104 nummerierte + 4 weitere = 108 gezählt). Lerne für die Klausur exakt die Zahl <b>108</b> aus deinem Skript!</div>
+
+    <h3>Allgemeiner viersätziger Aufbau der klassischen Sonate / Sinfonie</h3>
+    <div class="tw">
+      <table>
+        <tr>
+          <th>Satz</th>
+          <th>Tempo &amp; Charakter</th>
+          <th>Typische Form</th>
+        </tr>
+        <tr>
+          <td><b>1. Satz (Kopfsatz)</b></td>
+          <td>Schnell, dramatisch/energisch</td>
+          <td>Sonatenhauptsatzform</td>
+        </tr>
+        <tr>
+          <td><b>2. Satz</b></td>
+          <td>Langsam, lyrisch/gesanglich</td>
+          <td>Liedform, Variation</td>
+        </tr>
+        <tr>
+          <td><b>3. Satz</b></td>
+          <td>Mittelschnell / tänzerisch</td>
+          <td><b>Menuett</b> (urspr. Paartanz im gemäßigten Tripeltakt; ab Beethovens <i>„Eroica“</i> durch das schnellere <b>Scherzo</b> abgelöst)</td>
+        </tr>
+        <tr>
+          <td><b>4. Satz (Finale)</b></td>
+          <td>Schnell, effektvoll</td>
+          <td>Sonatenhauptsatzform, Variation, Rondo</td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- TAB 3: SONATENHAUPTSATZ & BEETHOVEN 5 -->
+  <section id="beethoven">
+    <h2>Sonatenhauptsatzform &amp; Beethovens 5. Sinfonie</h2>
+
+    <div class="k">
+      <b>Sonatenhauptsatzform (SHF):</b> Wichtigste Großform der Wiener Klassik (meist 1. Satz von Sonate, Sinfonie, Streichquartett). Sie basiert auf dem Dualismus zweier kontrastierender Themen und ihrer spannungsreichen Verarbeitung in drei Hauptteilen: <b>Exposition – Durchführung – Reprise</b> (optional gerahmt von <b>Introduktion</b> und <b>Coda</b>).
+    </div>
+
+    <h3>Aufbau der Sonatenhauptsatzform (inkl. Tonartenplan)</h3>
+    <div class="tw">
+      <table>
+        <tr>
+          <th>Formteil</th>
+          <th>Unterabschnitte &amp; Inhalt</th>
+          <th>Tonart in DUR</th>
+          <th>Tonart in MOLL</th>
+        </tr>
+        <tr>
+          <td><b>Introduktion</b> <i>(optional)</i></td>
+          <td>Langsame Einleitung vor dem eigentlichen Hauptsatz.</td>
+          <td>Meist Tonika / Dominante</td>
+          <td>Meist Tonika / Dominante</td>
+        </tr>
+        <tr>
+          <td><b>1. Exposition</b><br><span class="tag">Wird wiederholt</span></td>
+          <td>
+            • <b>1. Themenkomplex / Hauptsatz (HS):</b> Energisch, markant.<br>
+            • <b>Überleitung (Ü):</b> Moduliert mit „Doppelpunkt“.<br>
+            • <b>2. Themenkomplex / Seitensatz (SS):</b> Kontrastierend, lyrisch.<br>
+            • <b>Schlussgruppe / Schlussteil (SchlT):</b> Abschluss der Exposition.
+          </td>
+          <td>
+            HS: <b>Tonika (T / I)</b><br>
+            SS: <b>Dominante (D / V)</b>
+          </td>
+          <td>
+            HS: <b>Tonika (t / i)</b><br>
+            SS: <b>Tonikaparallele (tP / III)</b>
+          </td>
+        </tr>
+        <tr>
+          <td><b>2. Durchführung</b></td>
+          <td><b>Motivisch-thematische Arbeit</b> (Abspaltung, Sequenzierung, Umkehrung, Engführung) und <b>harmonische Freiheit</b> (häufige Modulationen durch entfernte Tonarten; am Ende Rückleitung zur Dominante <b>D</b>).</td>
+          <td>Freie Modulationen → <b>D</b></td>
+          <td>Freie Modulationen → <b>D</b></td>
+        </tr>
+        <tr>
+          <td><b>3. Reprise</b></td>
+          <td>Wiederaufnahme der Exposition, aber der Konflikt ist gelöst: <b>1. Thema (HS) und 2. Thema (SS) stehen beide in der Tonika!</b> (Dazwischen <i>Einrichtung</i> statt echter Modulation; am Ende <i>Schlussgruppe</i>).</td>
+          <td>
+            HS: <b>Tonika (T)</b><br>
+            SS: <b>Tonika (T)</b>
+          </td>
+          <td>
+            HS: <b>Tonika (t)</b><br>
+            SS: <b>Tonika (t)</b>
+          </td>
+        </tr>
+        <tr>
+          <td><b>Coda</b> <i>(optional)</i></td>
+          <td>Schlussanhang zur Bekräftigung des Schlusses (bei Beethoven oft zu einer „zweiten Durchführung“ erweitert).</td>
+          <td><b>Tonika (T)</b></td>
+          <td><b>Tonika (t)</b></td>
+        </tr>
+      </table>
+    </div>
+
+    <h3>Ludwig van Beethoven: Biografie &amp; Deutungen der 5. Sinfonie</h3>
+    <div class="g">
+      <div class="c">
+        <div class="card-icon">🦅</div>
+        <h3>Persönlichkeit &amp; Lebensweg</h3>
+        <ul>
+          <li><b>Selbstbewusst &amp; unbeugsam:</b> Trat gegenüber Adeligen souverän auf (Begegnung mit Goethe im Kurpark Teplitz 1811: Beethoven ging mitten durch die Hofgesellschaft, Goethe trat zur Seite; Beethoven kritisierte Goethes Hang zur „Hofluft“). Konzert-Ausruf bei lautem Publikum: <i>„Vor solchen Schweinen spiele ich nicht.“</i></li>
+          <li><b>Unglücklich im Persönlichen:</b> Äußerlich pockennarbig, klein, ungepflegt, schroff und aufbrausend; fand nie eine Partnerin.</li>
+          <li><b>Neffe Karl:</b> Nahm den Sohn seines verstorbenen Bruders zu sich; Erziehung scheiterte an Beethovens überhöhten Ansprüchen.</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">🦻</div>
+        <h3>Tragische Ertaubung</h3>
+        <ul>
+          <li>Ab dem <b>28. Lebensjahr</b> erste Symptome eines Gehörleidens (Nutzung von Hörrohren).</li>
+          <li>Ab dem <b>36. Lebensjahr</b> Gespräche nur noch schriftlich möglich (Konversationshefte).</li>
+          <li><b>Heiligenstädter Testament (1802):</b> Erschütternder Brief an seine Brüder über seine Verzweiflung und den Willen, für seine Kunst weiterzuleben.</li>
+          <li><b>Uraufführung 9. Sinfonie (1824):</b> Assistierender Dirigent nötig; Beethoven musste nach dem Schluss zum applaudierenden Publikum umgedreht werden.</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">🎭</div>
+        <h3>5 Deutungen der 5. Sinfonie</h3>
+        <ol>
+          <li><b>Persönlicher Leidensweg („Schicksalssinfonie“):</b> <i>„Ich will dem Schicksal in den Rachen greifen“</i> (Beethoven überliefert).</li>
+          <li><b>Politischer Freiheitskampf:</b> Sinnbild für den Kampf gegen napoleonische Tyrannei (Französische Revolution 1789, Kaiserkrönung Napoleons 1804).</li>
+          <li><b>Romantische Sicht:</b> Ausdruck des Ungeheuren und Unermesslichen (<i>„…Zuhörer unwiderstehlich fortreißt in das wundervolle Geisterreich des Unendlichen“</i> – E. T. A. Hoffmann, 1810).</li>
+          <li><b>Ideologische Vereinnahmung im NS:</b> Missdeutung als Ausdruck nationalsozialistischer Weltanschauung (<i>„Existenzkampf eines Volkes, das einen Führer sucht und endlich findet“</i> – Arnold Schering, 1935).</li>
+          <li><b>Humanistisches Bekenntnis:</b> „Durch Nacht zum Licht“ – <i>per aspera ad astra</i> (Weg vom dramatischen c-Moll zum strahlenden C-Dur im 4. Satz).</li>
+        </ol>
+      </div>
+    </div>
+
+    <h3>Musikalische Analyse: 5. Sinfonie in c-Moll (op. 67)</h3>
+    <div class="c">
+      <h3>1. Satz: Allegro con brio (Sonatenhauptsatzform)</h3>
+      <ul>
+        <li><b>Zyklische Anlage:</b> Das berühmte 4-Ton-Kopfmotiv (3 Achtel + 1 Halbe mit Fermate: <i>kurz-kurz-kurz-lang</i>, sogenanntes <b>„Klopfmotiv“</b>) zieht sich als „roter Faden“ durch alle vier Sätze.</li>
+        <li><b>Thema 1 (c-Moll):</b> Stürmisch, drängend, basierend auf dem 4-Ton-Kopfmotiv; <b>durchbrochener Satz</b> (das Thema durchläuft verschiedene Stimmen/Instrumentengruppen), Lautstärke <i>mf – f</i>.</li>
+        <li><b>Überleitung:</b> Markanter Hornruf (Hörner) leitet zum zweiten Thema über.</li>
+        <li><b>Thema 2 (Es-Dur – Tonikaparallele):</b> Gesanglich, lyrisch, legato und sehr weich in den hohen Streichern (völliger Kontrast zu Thema 1), aber im Bass begleitet das Klopfmotiv weiter!</li>
+        <li><b>Besonderheiten 1. Satz:</b> Durchführung verarbeitet überwiegend Thema 1; in der Reprise erklingt ein überraschendes, kurzes <b>Oboensolo</b> (kadenzartig); die Coda bringt eine neue dramatische Steigerung (wie eine zweite Durchführung).</li>
+        <li><b>Hör-Ablauf (Richtwerte aus dem Unterricht):</b> 0:00 Exposition (T1 &amp; T2) → 1:25 Wiederholung Exposition → 2:50 Durchführung → 4:10 Reprise → 5:51 Coda.</li>
+      </ul>
+    </div>
+
+    <div class="tw">
+      <table>
+        <tr>
+          <th>Satz</th>
+          <th>Tempo &amp; Form</th>
+          <th>Musikalische Merkmale (aus Tafelbild/Notizen)</th>
+        </tr>
+        <tr>
+          <td><b>2. Satz</b></td>
+          <td>Andante con moto<br><i>Variationssatz (2 Themen)</i></td>
+          <td>1. Thema: kantabel in Viola &amp; Violoncello; 2. Thema: feierlich-hymnisch (mit Bläsern und Bezug zum Klopfmotiv).</td>
+        </tr>
+        <tr>
+          <td><b>3. Satz</b></td>
+          <td>Allegro<br><i>Scherzo (A–B–A')</i></td>
+          <td>Geheimnisvoller Beginn in tiefen Streichern (<i>pp</i>); im Hauptteil kehrt das <b>Klopfmotiv</b> rhythmisch prägnant (<i>ff</i> in den Hörnern) zurück; geht ohne Pause (attacca) in den 4. Satz über.</td>
+        </tr>
+        <tr>
+          <td><b>4. Satz</b></td>
+          <td>Allegro<br><i>Sonatenhauptsatzform</i></td>
+          <td>Triumphaler Durchbruch nach <b>C-Dur</b> (<i>ff</i>, positiver, energischer Charakter; „Durch Nacht zum Licht“).</td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- TAB 4: OPER IM WANDEL DER ZEIT -->
+  <section id="oper">
+    <h2>Die Oper im Wandel der Zeit</h2>
+    <div class="k">
+      <b>Oper (lat. <i>opera</i> = Werk / <i>dramma per musica</i>):</b> Bühnenwerk, in dem eine dramatische Handlung durch Gesang (Arien, Rezitative, Ensembles, Chöre), Instrumentalmusik (Orchester) und szenische Darstellung gestaltet wird.
+    </div>
+
+    <div class="tw">
+      <table>
+        <tr>
+          <th>Epoche / Zeit</th>
+          <th>Entwicklung &amp; Merkmale</th>
+          <th>Wichtige Komponisten &amp; Werke</th>
+        </tr>
+        <tr>
+          <td><b>Antike</b></td>
+          <td>Antikes Drama: Theaterstück mit gesungenen Rollen und Chor bei sparsamer Instrumentalbegleitung (Vorbild für die Entstehung der Oper).</td>
+          <td>Griechische Tragödie (Sophokles, Euripides)</td>
+        </tr>
+        <tr>
+          <td><b>17. Jahrhundert</b><br><i>(Barock)</i></td>
+          <td>
+            • <b>Um 1600 in Italien:</b> Erneuerung des antiken Dramas durch die <b>Florentiner Camerata</b> (Kreis humanistischer Gelehrter und Künstler).<br>
+            • Erfindung der <b>Monodie</b> (natürlicher, ausdrucksvoller Sologesang mit Generalbass-Stützakkorden) und des <i>Dramma per musica</i>.<br>
+            • <b>1637:</b> Eröffnung des ersten kommerziellen Opernhauses in Venedig (Oper wird Unterhaltungsform für ein breites Publikum).
+          </td>
+          <td><b>Claudio Monteverdi:</b> <i>„L’Orfeo“</i> (<b>1607</b>) als erste eigentliche Oper</td>
+        </tr>
+        <tr>
+          <td><b>18. Jahrhundert</b><br><i>(Spätbarock &amp; Klassik)</i></td>
+          <td>
+            • <b>Um 1700 Neapolitanische Opernschule</b> (Alessandro Scarlatti): Ausprägung von <b>Opera seria</b> (ernste Oper mit antiken/historischen Stoffen, sog. Nummernoper) und <b>Opera buffa</b> (heitere Oper aus Stoffen der Commedia dell’arte, ab ca. 1750).<br>
+            • Sängerkult (Primadonna und Kastratengesang) &amp; prunkvolle barocke Opernausstattung.<br>
+            • <b>1770 Opernreform Christoph Willibald Glucks:</b> Oper wird lebendiger, organischer, spannender und natürlicher (Abkehr von reiner Virtuosen-Show).<br>
+            • <b>Höhepunkt in der Klassik:</b> Mozarts vielseitiges Opernschaffen; <b>Deutsches Singspiel</b> (märchenhafte Handlung, gesprochene Dialoge, Lieder).<br>
+            • Außerdem: Französische <i>Opéra comique</i> sowie Revolutions- und Schreckensoper.
+          </td>
+          <td>
+            • <b>G. F. Händel:</b> <i>„Xerxes“</i>, <i>„Giulio Cesare in Egitto“</i><br>
+            • <b>C. W. Gluck:</b> <i>„Orfeo ed Euridice“</i><br>
+            • <b>W. A. Mozart:</b> <i>„Idomeneo“</i> (Opera seria); <i>„Le nozze di Figaro“</i>, <i>„Così fan tutte“</i>, <i>„Don Giovanni“</i> (Opera buffa); <i>„Die Zauberflöte“</i> (Dt. Singspiel)<br>
+            • <b>L. van Beethoven:</b> <i>„Fidelio“</i> (Revolutions-/Befreiungsoper)
+          </td>
+        </tr>
+        <tr>
+          <td><b>19. Jahrhundert</b><br><i>(Romantik)</i></td>
+          <td>
+            • <b>Nationale Schulen / Nationaloper:</b> Opern in der jeweiligen Landessprache mit folkloristischen Elementen.<br>
+            • <b>Deutschland:</b> Romantische Oper (Naturmystik, Sagenstoffe).<br>
+            • <b>Italien:</b> Gesangsoper Verdis (Technik des <b>Belcanto</b> = „schöner Gesang“).<br>
+            • <b>2. Hälfte 19. Jh.:</b> Erneuerung der Oper durch <b>Richard Wagner</b> zum <b>Musikdrama</b> (äußerste Verwobenheit von Musik, Dichtung, bildender Kunst etc. zu einem <b>Gesamtkunstwerk</b>; Leitmotivtechnik).
+          </td>
+          <td>
+            • <b>Nationaloper:</b> Georges Bizet (<i>„Carmen“</i>), Bedřich Smetana (<i>„Die verkaufte Braut“</i>)<br>
+            • <b>Romantische Oper:</b> Carl Maria von Weber (<i>„Der Freischütz“</i>)<br>
+            • <b>Italien:</b> Giuseppe Verdi (<i>„Rigoletto“</i>, <i>„La traviata“</i>, <i>„Aida“</i>)<br>
+            • <b>Musikdrama:</b> Richard Wagner (<i>„Tristan und Isolde“</i>, <i>„Tannhäuser“</i>, <i>„Lohengrin“</i>, <i>„Parsifal“</i>, <i>„Die Meistersinger von Nürnberg“</i>, <i>„Der Ring des Nibelungen“</i> – vierteilig)
+          </td>
+        </tr>
+        <tr>
+          <td><b>20. Jahrhundert</b><br><i>(Moderne)</i></td>
+          <td>
+            • Große stilistische Vielfalt und Internationalisierung der Oper.<br>
+            • Neue Untergattungen: Musikdrama, Sinfonieoper, Märchenoper, Literaturoper, Miniaturoper, atonale Oper, Filmoper, Rockoper etc.
+          </td>
+          <td>
+            • <b>Alban Berg:</b> <i>„Wozzeck“</i> (Literaturoper, atonal)<br>
+            • <b>George Gershwin:</b> <i>„Porgy and Bess“</i> (Literaturoper, Volksoper)<br>
+            • <b>Andrew Lloyd Webber:</b> <i>„Jesus Christ Superstar“</i> (Rockoper)
+          </td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- TAB 5: MUSIKALISCHE PARAMETER (RECHERCHIERT & ERGÄNZT) -->
+  <section id="parameter">
+    <h2>Die 5 wichtigsten Parameter in der Musik</h2>
+    <div class="w">
+      <b>Recherchierte Ergänzung (nicht im PDF-Anhang enthalten):</b> Musikalische Parameter sind die grundlegenden Bausteine bzw. Eigenschaften eines Tons oder Musikstücks, mit denen man Musik objektiv beschreiben und in der Höranalyse untersuchen kann.
+    </div>
+
+    <div class="tw">
+      <table>
+        <tr>
+          <th>Parameter</th>
+          <th>Bedeutung &amp; Fachbegriffe</th>
+          <th>So hörst du es einfach raus (Hör-Tipps)</th>
+        </tr>
+        <tr>
+          <td><b>1. Dynamik</b><br><span class="tag">Lautstärke</span></td>
+          <td>Beschreibt die <b>Lautstärke</b> und ihre Veränderungen im Verlauf eines Stücks.<br>
+          • <i>Stufen:</i> <b>pp</b> (pianissimo = sehr leise), <b>p</b> (piano = leise), <b>mf</b> (mezzoforte = mittellaut), <b>f</b> (forte = laut), <b>ff</b> (fortissimo = sehr laut).<br>
+          • <i>Übergänge:</i> <b>crescendo</b> (lauter werdend), <b>decrescendo / diminuendo</b> (leiser werdend), <b>sforzato (sfz)</b> (plötzlicher Akzent).</td>
+          <td>Achte auf Kontraste: Wird die Musik plötzlich ganz zart und zurückhaltend (z. B. 2. Thema bei Beethoven) oder schlägt das ganze Orchester wuchtig ein (<i>ff</i>)? Schwillt ein Ton langsam an wie eine Welle (<i>crescendo</i>)?</td>
+        </tr>
+        <tr>
+          <td><b>2. Rhythmik &amp; Metrum</b><br><span class="tag">Zeitliche Ordnung</span></td>
+          <td>Beschreibt die <b>zeitliche Gliederung</b> von Tönen (Tondauern) und Betonungen.<br>
+          • <b>Metrum / Taktart:</b> Regelmäßiger Grundpuls (z. B. 2/4-, 3/4-Walzertakt, 4/4-Takt).<br>
+          • <b>Rhythmus:</b> Konkrete Abfolge kurzer und langer Notenwerte (z. B. punktiert, Synkopen, Triolen, Ostinato).</td>
+          <td>Kannst du im 2er-Schritt (1–2, Marsch) oder im 3er-Schwung (1–2–3, Menuett/Walzer) mitwippen? Achte auf markante „Klopf-Muster“ wie Beethovens <i>kurz-kurz-kurz-lang</i> oder Verschiebungen gegen den Grundschlag (Synkopen).</td>
+        </tr>
+        <tr>
+          <td><b>3. Melodik</b><br><span class="tag">Tonhöhenverlauf</span></td>
+          <td>Beschreibt die <b>Abfolge verschiedener Tonhöhen</b> (Melodielinie / Thema / Motiv).<br>
+          • <i>Bewegung:</i> Tonwiederholung, <b>Sekundschritte</b> (fließend, sanglich) oder große <b>Sprünge</b> (dramatisch, zackig).<br>
+          • <i>Richtung &amp; Ambitus:</i> Aufsteigend, absteigend, wellenförmig; Tonumfang (eng vs. weit).</td>
+          <td>Welche Linie kannst du nachsingen? Geht die Melodie stufenweise und weich auf und ab (wie eine Gesangslinie) oder springt sie abrupt nach oben/unten? Wiederholt sich ein kurzer Baustein (Motiv) ständig?</td>
+        </tr>
+        <tr>
+          <td><b>4. Harmonik</b><br><span class="tag">Zusammenklang</span></td>
+          <td>Beschreibt den <b>Zusammenklang mehrerer Töne</b> (Akkorde) und deren Fortschreitung.<br>
+          • <b>Tongeschlecht:</b> <b>Dur</b> (hell, strahlend, stabil) vs. <b>Moll</b> (dunkel, ernst, melancholisch).<br>
+          • <b>Spannung:</b> <b>Konsonanz</b> (wohlklingend, entspannt) vs. <b>Dissonanz</b> (reibend, spannungsvoll) sowie <b>Modulation</b> (Tonartwechsel).</td>
+          <td>Stimmungs-Check: Klingt der Abschnitt eher düster/dramatisch (<b>Moll</b>, z. B. Beginn 5. Sinfonie) oder strahlend/siegesgewiss (<b>Dur</b>, z. B. 4. Satz)? Reiben sich Töne schmerzhaft aneinander (Dissonanz) oder lösen sie sich harmonisch auf?</td>
+        </tr>
+        <tr>
+          <td><b>5. Klangfarbe &amp; Instrumentation</b><br><span class="tag">Klangcharakter</span></td>
+          <td>Beschreibt den <b>spezifischen Klangcharakter</b> eines Instruments, einer Stimme oder eines Ensembles (Besetzung) sowie die Spielweise (Artikulation: <i>legato</i> = gebunden, <i>staccato</i> = kurz/abgestoßen).</td>
+          <td>Wer spielt gerade die Hauptstimme? Höre gezielt nach Instrumentengruppen: warme, weiche <b>Streicher</b>, glänzende/schmetternde <b>Blechbläser</b> (Hörner, Trompeten), singende <b>Holzbläser</b> (Oboe, Flöte) oder markante <b>Pauken</b>.</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="k">
+      <b>Merkhilfe für die Höranalyse in der Klausur („D-R-M-H-K“ + Tempo):</b><br>
+      Wenn du ein Hörbeispiel analysierst, gehe immer systematisch vor: 1. <b>Tempo</b> (langsam/schnell) &amp; <b>Rhythmik/Takt</b> → 2. <b>Dynamik</b> (laut/leise, Kontraste) → 3. <b>Melodik</b> (kantabel/sprunghaft, Motive) → 4. <b>Harmonik</b> (Dur/Moll) → 5. <b>Klangfarbe/Instrumentation</b> (welche Instrumente spielen was?).
+    </div>
+  </section>
+
+  <!-- TAB 6: HÖRBEISPIELE -->
+  <section id="hoer">
+    <h2>Hörbeispiele – Klausurtraining</h2>
+    <div class="k">
+      <b>Hörtraining:</b> Höre dir die Ausschnitte an und versuche, den genauen <b>Werktitel</b> und den <b>Komponisten</b> ohne Nachsehen zu bestimmen. Nutze den <b>Shuffle-Modus</b>, damit du dir nicht die Reihenfolge von 1 bis 12 merkst!
+    </div>
+    <div class="row">
+      <button class="btn" id="hb-sh">🔀 Shuffle-Modus (Zufällig mischen)</button>
+      <button class="btn s" id="hb-rs">🔢 Originalreihenfolge (1–12)</button>
+      <button class="btn s" id="hb-hideall">🙈 Alle Lösungen verbergen</button>
+    </div>
+    <p id="hb-status" style="margin-bottom:8px"></p>
+    <div id="hb-list"></div>
+  </section>
+
+  <!-- TAB 7: KARTEIKARTEN -->
+  <section id="kar">
+    <h2>Karteikarten</h2>
+    <p id="kinfo" class="k"></p>
+    <div class="fc" id="card" tabindex="0" role="button" aria-label="Karte umdrehen"></div>
+    <div class="row">
+      <button class="btn s" id="kp">Zurück</button>
+      <button class="btn s" id="kf">Umdrehen</button>
+      <button class="btn s" id="kn">Weiter</button>
+      <button class="btn" id="kok">Gewusst</button>
+      <button class="btn s" id="kno">Nochmal</button>
+      <button class="btn s" id="ksh">Mischen</button>
+    </div>
+  </section>
+
+  <!-- TAB 8: QUIZ -->
+  <section id="qz">
+    <h2>Klausur-Quiz</h2>
+    <div id="qbox"></div>
+  </section>
+
+  <!-- TAB 9: FORTSCHRITT -->
+  <section id="cl">
+    <h2>Lernfortschritt – Das muss ich können</h2>
+    <div class="bar"><i id="pb"></i></div>
+    <p id="pt" class="k"></p>
+    <div class="c chk" id="cbox"></div>
+    <button class="btn s" id="crs">Zurücksetzen</button>
+  </section>
+
+  <!-- TAB 10: LERNTIPPS -->
+  <section id="tip">
+    <h2>Lerntipps für die Musikklausur</h2>
+    <div class="g">
+      <div class="c">
+        <div class="card-icon">🌙</div>
+        <h3>Am Vorabend</h3>
+        <ul>
+          <li><b>Lebensdaten &amp; Schlüsseljahre checken:</b> Haydn (1732–1809), Mozart (1756–1791), Beethoven (1770–1827), Wiener Klassik (1760–1820), <i>L’Orfeo</i> (1607), Glucks Opernreform (1770).</li>
+          <li><b>Kein neues Material mehr pauken:</b> Lieber einmal das Schema der Sonatenhauptsatzform auf ein leeres Blatt zeichnen.</li>
+          <li>Ausreichend schlafen – für Höranalysen braucht dein Gehör Konzentration.</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">🎧</div>
+        <h3>Aktiv lernen</h3>
+        <ul>
+          <li><b>Hörtraining:</b> Nutze den Tab <b>Hörbeispiele</b> im Shuffle-Modus, bis du alle 12 Werke samt Komponist in den ersten Sekunden sicher erkennst.</li>
+          <li><b>Parameter-Check:</b> Übe an beliebigen Musikstücken, in 30 Sekunden <b>Dynamik, Rhythmik, Melodik, Harmonik und Klangfarbe</b> zu benennen.</li>
+          <li><b>Begriffe verknüpfen:</b> Ordne Operngattungen (Opera seria, Opera buffa, Singspiel, Musikdrama) immer einem Komponisten und einem Werkbeispiel zu.</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">✍️</div>
+        <h3>In der Klausur (Operatoren)</h3>
+        <ul>
+          <li><b>Nennen / Aufzählen:</b> Knapp und präzise Fakten angeben (z. B. drei Themenfelder der chor.com).</li>
+          <li><b>Beschreiben:</b> Musikalische Merkmale objektiv mit Fachbegriffen (Parametern) darstellen, noch ohne Wertung.</li>
+          <li><b>Erklären / Deuten:</b> Zusammenhänge aufzeigen (z. B. wie der Wechsel von c-Moll zu C-Dur die Deutung „Durch Nacht zum Licht“ stützt).</li>
+          <li><b>Vergleichen:</b> Gemeinsamkeiten und Unterschiede strukturiert gegenüberstellen (z. B. Thema 1 vs. Thema 2 bei Beethoven).</li>
+        </ul>
+      </div>
+      <div class="c">
+        <div class="card-icon">⚠️</div>
+        <h3>Typische Fehler vermeiden</h3>
+        <ul>
+          <li><b>Tonarten in der Sonatenhauptsatzform verwechseln:</b> In der Exposition steht Thema 2 in <b>Dur → Dominante (D)</b>, in <b>Moll → Tonikaparallele (tP)</b>! In der Reprise stehen <b>beide in der Tonika</b>.</li>
+          <li><b>Menuett und Scherzo vertauschen:</b> Ursprünglich steht im 3. Satz ein <b>Menuett</b>; erst ab Beethovens 3. Sinfonie (<i>„Eroica“</i>) wird es durch das <b>Scherzo</b> abgelöst.</li>
+          <li><b>Umgangssprache statt Fachsprache:</b> Schreibe nicht „wird lauter und traurig“, sondern „crescendo und Wechsel ins Tongeschlecht Moll“.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>Viel Erfolg bei der Klausur <span>🎼</span></footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const T=[
+  ["chor","🎤 Chor.com"],
+  ["klassik","🏛️ Wiener Klassik"],
+  ["beethoven","🎼 SHF & Beethoven 5"],
+  ["oper","🎭 Operngeschichte"],
+  ["parameter","🎚️ Parameter"],
+  ["hoer","🎧 Hörbeispiele"],
+  ["kar","🃏 Karteikarten"],
+  ["qz","🧠 Quiz"],
+  ["cl","✅ Fortschritt"],
+  ["tip","💡 Lerntipps"]
+];
+const nav=$("#nav");
+T.forEach(([id,l])=>{
+  const b=document.createElement("button");
+  b.textContent=l;
+  b.className="tab";
+  b.setAttribute("role","tab");
+  b.dataset.t=id;
+  b.onclick=()=>show(id);
+  nav.append(b);
+});
+function show(id){
+  document.querySelectorAll("section").forEach(s=>s.classList.toggle("on",s.id===id));
+  nav.querySelectorAll("button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===id));
+  scrollTo(0,0);
+}
+show(T[0][0]);
+
+/* Hörbeispiele (exakte Werktitel & Komponisten aus dem Screenshot, relative Pfade HB/...) */
+const HB_ORIG=[
+  {nr:1,file:"HB/01_Haydn_Sinfonie_mit_dem_Paukenschlag.mp3",title:"Sinfonie mit dem Paukenschlag",composer:"Joseph Haydn"},
+  {nr:2,file:"HB/02_Haydn_Deutsche_Nationalhymne.mp3",title:"Deutsche Nationalhymne",composer:"Joseph Haydn"},
+  {nr:3,file:"HB/03_Beethoven_5_Sinfonie_1_Satz.mp3",title:"5. Sinfonie (1. Satz)",composer:"Ludwig van Beethoven"},
+  {nr:4,file:"HB/04_Beethoven_9_Sinfonie_4_Satz.mp3",title:"9. Sinfonie (4. Satz)",composer:"Ludwig van Beethoven"},
+  {nr:5,file:"HB/05_Beethoven_Mondscheinsonate.mp3",title:"Mondscheinsonate",composer:"Ludwig van Beethoven"},
+  {nr:6,file:"HB/06_Beethoven_Pathetique.mp3",title:"Pathetique",composer:"Ludwig van Beethoven"},
+  {nr:7,file:"HB/07_Beethoven_Fidelio_Gefangenenchor.mp3",title:"Fidelio, Gefangenenchor",composer:"Ludwig van Beethoven"},
+  {nr:8,file:"HB/08_Mozart_Eine_kleine_Nachtmusik.mp3",title:"Eine kleine Nachtmusik",composer:"Wolfgang Amadeus Mozart"},
+  {nr:9,file:"HB/09_Mozart_Zauberfloete_Arie_Koenigin_der_Nacht.mp3",title:"Die Zauberflöte: Arie der Königin der Nacht",composer:"Wolfgang Amadeus Mozart"},
+  {nr:10,file:"HB/10_Mozart_Klarinettenkonzert_A-Dur.mp3",title:"Klarinettenkonzert A-Dur",composer:"Wolfgang Amadeus Mozart"},
+  {nr:11,file:"HB/11_Mozart_Jupitersinfonie_4_Satz.mp3",title:"Jupitersinfonie: 4. Satz",composer:"Wolfgang Amadeus Mozart"},
+  {nr:12,file:"HB/12_Mozart_Requiem.mp3",title:"Requiem",composer:"Wolfgang Amadeus Mozart"}
+];
+let hbList=[...HB_ORIG];
+let hbShuffled=false;
+
+function renderHB(){
+  const box=$("#hb-list");
+  $("#hb-status").innerHTML=hbShuffled
+    ? `<span class="tag">Modus: Zufällige Reihenfolge (Shuffle aktiv)</span>`
+    : `<span class="tag">Modus: Originalreihenfolge (1–12)</span>`;
+  box.innerHTML=hbList.map((item,idx)=>`
+    <div class="hb-card">
+      <div class="hb-top">
+        <div>
+          <span class="tag">Hörbeispiel #${idx+1}</span>
+          ${hbShuffled?"":` <small style="margin-left:6px">(Liste Nr. ${item.nr})</small>`}
+        </div>
+        <button class="btn s hb-toggle" data-idx="${idx}">👁️ Lösung anzeigen</button>
+      </div>
+      <audio controls preload="metadata">
+        <source src="${item.file}" type="audio/mpeg">
+        <source src="./${item.file}" type="audio/mpeg">
+        <source src="/${item.file}" type="audio/mpeg">
+        Dein Browser unterstützt das Audio-Element nicht.
+      </audio>
+      <div class="hb-err">⚠️ Audiodatei konnte nicht geladen werden (<code>${item.file}</code>). Bitte sicherstellen, dass der Ordner <b>HB</b> im selben Verzeichnis wie diese HTML-Datei liegt.</div>
+      <div class="hb-sol" id="hb-sol-${idx}">
+        <p style="margin:0;color:var(--tx)"><b>Werktitel:</b> ${item.title}</p>
+        <p style="margin:4px 0 0;color:var(--a2)"><b>Komponist:</b> ${item.composer}</p>
+      </div>
+    </div>
+  `).join("");
+
+  box.querySelectorAll("audio").forEach(aud=>{
+    aud.addEventListener("play",()=>{
+      box.querySelectorAll("audio").forEach(other=>{
+        if(other!==aud) other.pause();
+      });
+    });
+    const lastSrc=aud.querySelector("source:last-of-type");
+    if(lastSrc){
+      lastSrc.addEventListener("error",()=>{
+        const errBox=aud.parentElement.querySelector(".hb-err");
+        if(errBox) errBox.style.display="block";
+      });
+    }
+  });
+
+  box.querySelectorAll(".hb-toggle").forEach(btn=>{
+    btn.onclick=()=>{
+      const idx=btn.dataset.idx;
+      const sol=$(`#hb-sol-${idx}`);
+      const isOpen=sol.classList.toggle("open");
+      btn.textContent=isOpen?"🙈 Lösung verbergen":"👁️ Lösung anzeigen";
+    };
+  });
+}
+
+$("#hb-sh").onclick=()=>{
+  hbList=[...HB_ORIG];
+  for(let i=hbList.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [hbList[i],hbList[j]]=[hbList[j],hbList[i]];
+  }
+  hbShuffled=true;
+  renderHB();
+};
+$("#hb-rs").onclick=()=>{
+  hbList=[...HB_ORIG];
+  hbShuffled=false;
+  renderHB();
+};
+$("#hb-hideall").onclick=()=>{
+  document.querySelectorAll(".hb-sol").forEach(s=>s.classList.remove("open"));
+  document.querySelectorAll(".hb-toggle").forEach(b=>b.textContent="👁️ Lösung anzeigen");
+};
+renderHB();
+
+/* Karteikarten */
+let C=[
+  ["Seit wann gibt es die chor.com, wo fand sie zuerst statt und wie lautet ihr Motto?","Seit <b>2011</b>, erstes Mal in <b>Leipzig</b>; Motto: <b>„Building Bridges“</b> (internationales Chortreffen für Vokalmusik)."],
+  ["Nenne 5 aktuelle Themenfelder zeitgemäßer Vokalmusik aus dem Programm der chor.com.","Z. B. <b>Chor und Kinder</b> (Abenteuermusicals), <b>Demokratie</b>, <b>Inklusion</b> (Gebärdensprache), <b>Kinderschutz</b>, <b>Geschichte</b> (Lieder aus Sachsenhausen), <b>Religion</b>, <b>Gesundheit</b>, <b>Altern</b> (Ü70), <b>interkulturell</b> („Chor zur Welt“), <b>Gesang interdisziplinär</b>."],
+  ["Welchen Zeitraum umfasst die Wiener Klassik und was bedeutet „klassisch“?","<b>1760–1820</b>. Rückblickend gemeint als <b>„formvollendet, erstrangig, mustergültig“</b>."],
+  ["Nenne die drei Hauptvertreter der Wiener Klassik mit Lebensdaten und Berufsstatus.","• <b>Joseph Haydn</b> (1732–1809) – angestellt<br>• <b>Wolfgang Amadeus Mozart</b> (1756–1791) – angestellt und freischaffend<br>• <b>Ludwig van Beethoven</b> (1770–1827) – freischaffend"],
+  ["Welche gesellschaftlichen Entwicklungen prägten die Wiener Klassik?","Französische Revolution, Gedankengut der <b>Aufklärung</b>, <b>Säkularisierung</b>, Erstarkung des Bürgertums, Berufsmusikertum und ein <b>„freier Markt“</b> für Komponisten."],
+  ["Wie ist der allgemeine 4-sätzige Aufbau einer klassischen Sinfonie/Sonate?","1. Satz: schnell (Sonatenhauptsatz)<br>2. Satz: langsam (Liedform, Variation)<br>3. Satz: mittelschnell/tänzerisch (Menuett / ab Beethoven Scherzo)<br>4. Satz: schnell/Finale (Sonatenhauptsatz, Variation, Rondo)"],
+  ["Welche Besetzung hat ein klassisches Streichquartett?","<b>Zwei Violinen, Bratsche (Viola) und Violoncello</b> (meist 4-sätzig in Sonatenform)."],
+  ["Seit welchem Werk wird das Menuett im 3. Satz durch das Scherzo abgelöst?","Seit Ludwig van Beethovens <b>3. Sinfonie („Eroica“)</b>."],
+  ["Nenne die drei Hauptteile der Sonatenhauptsatzform (plus optionale Rahmenteile).","Optional: <b>Introduktion</b><br>1. <b>Exposition</b><br>2. <b>Durchführung</b><br>3. <b>Reprise</b><br>Optional: <b>Coda</b>"],
+  ["Wie verhalten sich die Tonarten in der Exposition (Dur vs. Moll)?","• <b>Dur:</b> 1. Thema in <b>Tonika (T)</b> → 2. Thema in <b>Dominante (D)</b><br>• <b>Moll:</b> 1. Thema in <b>Tonika (t)</b> → 2. Thema in <b>Tonikaparallele (tP)</b>"],
+  ["Was passiert in der Durchführung der Sonatenhauptsatzform?","<b>Motivisch-thematische Arbeit</b> (Verarbeitung/Zerlegung der Themen) und <b>harmonische Freiheit</b> (Modulationen; am Ende Rückführung zur Dominante)."],
+  ["Was ist das entscheidende Merkmal der Reprise in der Sonatenhauptsatzform?","<b>Beide Themen</b> (Hauptsatz und Seitensatz) stehen nun in der <b>Tonika</b> (der harmonische Konflikt ist gelöst)."],
+  ["Wie kontrastieren Thema 1 und Thema 2 im 1. Satz von Beethovens 5. Sinfonie?","• <b>Thema 1 (c-Moll):</b> stürmisch, 4-Ton-Kopfmotiv („Klopfmotiv“), durchbrochener Satz, <i>mf–f</i>.<br>• <b>Thema 2 (Es-Dur):</b> gesanglich/lyrisch, legato, weich in hohen Streichern (übergeleitet durch Hornruf)."],
+  ["Welche Besonderheit tritt in der Reprise des 1. Satzes von Beethovens 5. Sinfonie auf?","Ein kurzes, ausdrucksvolles <b>Oboensolo</b> unterbricht den stürmischen Ablauf."],
+  ["Was ist das „Heiligenstädter Testament“?","Ein erschütternder Brief Beethovens an seine Brüder (1802), in dem er seine Verzweiflung über seine fortschreitende <b>Ertaubung</b> (Symptome ab 28, ab 36 nur schriftliche Gespräche) schildert."],
+  ["Nenne 3 verschiedene Deutungen von Beethovens 5. Sinfonie.","1. Persönlicher Leidensweg („Schicksalssinfonie“)<br>2. Freiheitskampf gegen napoleonische Tyrannei<br>3. Romantisch („Geisterreich des Unendlichen“, E. T. A. Hoffmann)<br>4. NS-Vereinnahmung (A. Schering 1935)<br>5. Humanistisch: „Durch Nacht zum Licht“ (<i>per aspera ad astra</i>)"],
+  ["Wann, wo und durch wen entstand die erste eigentliche Oper?","<b>1607</b> in Italien (unter Einfluss der Florentiner Camerata): <b>Claudio Monteverdi</b> mit <i>„L’Orfeo“</i> (Nutzung der Monodie)."],
+  ["Was unterscheidet Opera seria, Opera buffa und deutsches Singspiel?","• <b>Opera seria:</b> ernste Oper (antike/historische Stoffe, Nummernoper)<br>• <b>Opera buffa:</b> heitere komische Oper (Commedia dell’arte)<br>• <b>Dt. Singspiel:</b> heitere/märchenhafte Oper mit <b>gesprochenen Dialogen</b> und Liedern (z. B. Mozarts <i>„Zauberflöte“</i>)"],
+  ["Was bedeutet Wagners Begriff „Musikdrama“ bzw. „Gesamtkunstwerk“ (19. Jh.)?","Äußerste Verwobenheit von <b>Musik, Dichtung, bildender Kunst und Szene</b> zu einer untrennbaren künstlerischen Einheit (z. B. <i>„Der Ring des Nibelungen“</i>)."],
+  ["Was beschreibt der Parameter „Dynamik“ und wie hört man ihn heraus?","Die <b>Lautstärke</b> und ihre Veränderungen (<i>pp, p, mf, f, ff</i> sowie <i>crescendo</i>/<i>decrescendo</i>). Man hört sie an Lautstärkekontrasten zwischen leisen, zarten Passagen und wuchtigen Tutti-Stellen."],
+  ["Was beschreibt der Parameter „Rhythmik & Metrum“?","Die <b>zeitliche Ordnung</b> der Töne: <b>Metrum</b> (regelmäßiger Grundpuls/Takt wie 2/4 oder 3/4) und <b>Rhythmus</b> (konkrete Abfolge kurzer/langer Notenwerte, z. B. Klopfmotiv oder Synkopen)."],
+  ["Woran erkennt man den Parameter „Harmonik“ beim Hören?","Am Zusammenklang und der emotionalen Färbung: <b>Dur</b> (hell, strahlend) vs. <b>Moll</b> (dunkel, ernst) sowie <b>Konsonanz</b> (entspannt) vs. <b>Dissonanz</b> (spannungsvoll/reibend)."],
+  ["Was umfasst der Parameter „Klangfarbe & Instrumentation“?","Den charakteristischen Klang der beteiligten <b>Instrumente/Stimmen</b> (z. B. Streicher vs. Hörner/Oboe) sowie Spielweisen wie <i>legato</i> (gebunden) oder <i>staccato</i> (kurz)."]
+];
+let ci=0,fl=false,kn=new Set;
+function rc(){
+  const c=$("#card"),[q,a]=C[ci];
+  c.className="fc"+(fl?" back":"");
+  c.innerHTML=fl?a:q;
+  $("#kinfo").textContent=`Karte ${ci+1} von ${C.length} · gewusst: ${kn.size}`;
+}
+const mv=d=>{ci=(ci+d+C.length)%C.length;fl=false;rc()};
+$("#card").onclick=$("#kf").onclick=()=>{fl=!fl;rc()};
+$("#card").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();fl=!fl;rc()}};
+$("#kp").onclick=()=>mv(-1);
+$("#kn").onclick=()=>mv(1);
+$("#kok").onclick=()=>{kn.add(C[ci][0]);mv(1)};
+$("#kno").onclick=()=>{kn.delete(C[ci][0]);mv(1)};
+$("#ksh").onclick=()=>{C.sort(()=>Math.random()-.5);ci=0;fl=false;rc()};
+rc();
+
+/* Quiz */
+const Q=[
+  ["In welcher Tonart steht das 2. Thema (Seitensatz) in der Exposition einer Sonatenhauptsatzform in Moll?",["In der Dominante (D)","In der Tonikaparallele (tP)","In der Subdominante (s)","In der gleichnamigen Dur-Tonart (T)"],1,"In Moll moduliert die Exposition vom 1. Thema (Tonika t) zur <b>Tonikaparallele (tP)</b> (bei Beethovens 5. Sinfonie von c-Moll nach Es-Dur)."],
+  ["Was geschieht harmonisch in der Reprise der Sonatenhauptsatzform?",["Beide Themen stehen in der Dominante.","Das 1. Thema steht in der Tonika, das 2. in der Tonikaparallele.","Sowohl das 1. als auch das 2. Thema stehen in der Tonika.","Es wird frei durch alle entfernten Tonarten moduliert."],2,"Die Reprise löst den harmonischen Konflikt der Exposition auf: Hauptsatz und Seitensatz erklingen beide in der <b>Tonika</b>."],
+  ["Welcher Satztyp löst ab Beethovens 3. Sinfonie („Eroica“) traditionell das Menuett im 3. Satz ab?",["Rondo","Scherzo","Rezitativ","Präludium"],1,"Das gemäßigte Menuett wird ab Beethovens „Eroica“ durch das schnellere, kontrastreichere <b>Scherzo</b> ersetzt."],
+  ["Welches Werk gilt als erste eigentliche Oper der Musikgeschichte (1607)?",["Wolfgang Amadeus Mozart – Die Zauberflöte","Christoph Willibald Gluck – Orfeo ed Euridice","Claudio Monteverdi – L’Orfeo","Richard Wagner – Tristan und Isolde"],2,"Claudio Monteverdis <b>„L’Orfeo“ (1607)</b> entstand unter dem Einfluss der Florentiner Camerata und gilt als erste eigentliche Oper."],
+  ["Was ist ein typisches Merkmal des deutschen Singspiels (z. B. Mozarts „Die Zauberflöte“)?",["Durchkomponiertes Musikdrama ohne Pausen","Gesprochene Dialoge zwischen den Musiknummern","Reiner A-cappella-Chorgesang","Ausschließliche Verwendung der italienischen Sprache"],1,"Das deutsche Singspiel verbindet Lieder/Arien mit <b>gesprochenen Dialogen</b> und oft märchenhaften Handlungen."],
+  ["Welcher Komponist prägte im 19. Jahrhundert das „Musikdrama“ als Gesamtkunstwerk?",["Giuseppe Verdi","Richard Wagner","Alessandro Scarlatti","George Gershwin"],1,"<b>Richard Wagner</b> verwob Musik, Dichtung und Szene in der 2. Hälfte des 19. Jahrhunderts zum <b>Musikdrama / Gesamtkunstwerk</b>."],
+  ["Wann fand die chor.com zum ersten Mal statt und wo?",["2011 in Leipzig","2005 in Hamburg","2015 in Berlin","1999 in Dresden"],0,"Die <b>chor.com</b> existiert seit <b>2011</b> und fand erstmals in <b>Leipzig</b> statt (Motto: „Building Bridges“)."],
+  ["Welches Projekt wird im Material als Beispiel für „Chor interkulturell“ genannt?",["Lieder aus Sachsenhausen","„Chor zur Welt“ der Elbphilharmonie Hamburg","Abenteuermusicals für Kinder","Logopädie im Chor"],1,"<b>„Chor zur Welt“</b> an der Elbphilharmonie Hamburg steht exemplarisch für interkulturelle Chorarbeit."],
+  ["Welche Besonderheit unterbricht die Reprise im 1. Satz von Beethovens 5. Sinfonie?",["Ein langes Klaviersolo","Ein kurzes Oboensolo","Ein Schlusschor auf „Ode an die Freude“","Ein Walzer im 3/4-Takt"],1,"In der Reprise des 1. Satzes fügt Beethoven ein überraschendes, kurzes <b>Oboensolo</b> ein."],
+  ["Welcher musikalische Parameter beschreibt Lautstärkeunterschiede wie „piano“, „forte“ und „crescendo“?",["Harmonik","Rhythmik","Dynamik","Melodik"],2,"Die <b>Dynamik</b> erfasst die Lautstärkeabstufungen (<i>pp</i> bis <i>ff</i>) und gleitende Lautstärkeänderungen (<i>crescendo</i> / <i>decrescendo</i>)."],
+  ["Woran erkennst du beim Hören sofort den Parameter „Harmonik“ (speziell das Tongeschlecht)?",["Ob ein Stück im 3/4- oder 4/4-Takt steht","Ob ein Abschnitt hell/strahlend (Dur) oder dunkel/ernst (Moll) klingt","Ob die Geigen legato oder staccato spielen","Ob die Musik langsam oder schnell ist"],1,"Das Tongeschlecht (<b>Dur vs. Moll</b>) sowie Konsonanz und Dissonanz gehören zum Parameter <b>Harmonik</b>."],
+  ["Welcher Zeitrahmen und welche Lebensdaten von Ludwig van Beethoven stimmen exakt?",["Wiener Klassik: 1760–1820 · Beethoven: 1770–1827","Wiener Klassik: 1750–1800 · Beethoven: 1756–1791","Wiener Klassik: 1780–1850 · Beethoven: 1732–1809","Wiener Klassik: 1600–1750 · Beethoven: 1770–1827"],0,"Die Wiener Klassik umfasst <b>1760–1820</b>; Ludwig van Beethoven lebte von <b>1770 bis 1827</b>."]
+];
+let qi=0,qs=0;
+function rq(){
+  const b=$("#qbox");
+  if(qi>=Q.length){
+    b.innerHTML=`<div class="c"><h3>Ergebnis: ${qs} von ${Q.length}</h3><p>${qs>=Q.length*.8?"Stark! Wiederhole nur noch die Fehler.":"Geh die falschen Themen nochmal in den Tabs durch."}</p><button class="btn" id="qr">Neu starten</button></div>`;
+    $("#qr").onclick=()=>{qi=qs=0;rq()};
+    return;
+  }
+  const [q,o,c,e]=Q[qi];
+  b.innerHTML=`<div class="bar"><i style="width:${qi/Q.length*100}%"></i></div><div class="c"><p><b>Frage ${qi+1}/${Q.length}:</b> ${q}</p>${o.map((t,i)=>`<button class="opt" data-i="${i}">${t}</button>`).join("")}<div id="fb"></div></div>`;
+  b.querySelectorAll(".opt").forEach(x=>x.onclick=()=>{
+    const i=+x.dataset.i;
+    b.querySelectorAll(".opt").forEach(y=>{
+      y.disabled=true;
+      if(+y.dataset.i===c)y.classList.add("ok");
+    });
+    if(i===c)qs++;else x.classList.add("no");
+    $("#fb").innerHTML=`<div class="k">${i===c?"Richtig. ":"Leider falsch. "}${e}</div><button class="btn" id="qn">Weiter</button>`;
+    $("#qn").onclick=()=>{qi++;rq()};
+  });
+}
+rq();
+
+/* Checkliste */
+const L=[
+  "Entstehung (2011, Leipzig), Motto („Building Bridges“) und zentrale Themenfelder der chor.com nennen und erläutern",
+  "Den zeitlichen Rahmen (1760–1820) sowie gesellschaftliche Hintergründe und Stilmerkmale der Wiener Klassik erklären",
+  "Die Hauptvertreter Haydn (1732–1809), Mozart (1756–1791) und Beethoven (1770–1827) mit Lebensdaten und Stellung (angestellt/freischaffend) zuordnen",
+  "Wichtige Gattungen der Wiener Klassik (Sonate, Sinfonie, Solokonzert, Streichquartett, Oper/Singspiel) inklusive Werkbeispielen unterscheiden",
+  "Den allgemeinen viersätzigen Aufbau einer klassischen Sinfonie/Sonate (inkl. Ablösung des Menuetts durch das Scherzo) wiedergeben",
+  "Den Aufbau der Sonatenhauptsatzform (Exposition, Durchführung, Reprise, Coda) mitsamt Tonartenplan für Dur und Moll skizzieren",
+  "Beethovens Biografie (Persönlichkeit, Ertaubung, Heiligenstädter Testament) mit den fünf Deutungen seiner 5. Sinfonie verknüpfen",
+  "Den 1. Satz von Beethovens 5. Sinfonie (Kopfmotiv, Kontrast Thema 1 vs. Thema 2, Oboensolo in der Reprise) sowie den Charakter der Sätze 2–4 beschreiben",
+  "Die Entwicklung der Oper von der Antike über Barock (Monteverdi, Opera seria/buffa) und Klassik (Gluck, Mozart) bis ins 19. (Verdi, Wagners Musikdrama) und 20. Jh. nachzeichnen",
+  "Die 5 wichtigsten musikalischen Parameter (Dynamik, Rhythmik/Metrum, Melodik, Harmonik, Klangfarbe) definieren und in Hörbeispielen sicher erkennen",
+  "Alle 12 Pflicht-Hörbeispiele von Haydn, Mozart und Beethoven im Shuffle-Modus sicher mit genauem Werktitel und Komponist erkennen"
+];
+let ck={};
+try{ck=JSON.parse(localStorage.getItem("fortschritt_musik")||"{}")}catch(e){}
+function rk(){
+  $("#cbox").innerHTML=L.map((t,i)=>`<label><input type="checkbox" data-i="${i}"${ck[i]?" checked":""}><span>${t}</span></label>`).join("");
+  $("#cbox").querySelectorAll("input").forEach(x=>x.onchange=()=>{
+    ck[x.dataset.i]=x.checked;
+    try{localStorage.setItem("fortschritt_musik",JSON.stringify(ck))}catch(e){}
+    up();
+  });
+  up();
+}
+function up(){
+  const n=L.filter((_,i)=>ck[i]).length;
+  $("#pb").style.width=n/L.length*100+"%";
+  $("#pt").textContent=`${n} von ${L.length} Themen sicher${n===L.length?" – bereit für die Klausur!":""}`;
+}
+$("#crs").onclick=()=>{
+  ck={};
+  try{localStorage.removeItem("fortschritt_musik")}catch(e){}
+  rk();
+};
+rk();
+</script>
+</body>
+</html>
