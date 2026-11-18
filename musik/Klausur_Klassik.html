@@ -711,13 +711,19 @@ function fmtTime(sec){
   return m+":"+(s<10?"0":"")+s;
 }
 
+function normalizeStr(str){
+  return str.toLowerCase()
+    .replace(/[äöüß]/g, m => ({'ä':'ae','ö':'oe','ü':'ue','ß':'ss'}[m]))
+    .replace(/[^a-z0-9]/g, '');
+}
+
 function renderHB(){
   const box=$("#hb-list");
   $("#hb-status").innerHTML=hbShuffled
     ? `<span class="tag">Modus: Zufällige Reihenfolge (Shuffle aktiv)</span>`
     : `<span class="tag">Modus: Originalreihenfolge (1–12)</span>`;
   box.innerHTML=hbList.map((item,idx)=>`
-    <div class="hb-card">
+    <div class="hb-card" data-title="${encodeURIComponent(item.title)}" data-composer="${encodeURIComponent(item.composer)}">
       <div class="hb-top">
         <div>
           <span class="tag">Hörbeispiel #${idx+1}</span>
@@ -737,6 +743,22 @@ function renderHB(){
         <button class="c-mute" type="button" aria-label="Ton an/aus">🔊</button>
       </div>
       <div class="hb-err">⚠️ Audiodatei konnte nicht geladen werden (<code>${item.file}</code>). Bitte sicherstellen, dass der Ordner <b>HB</b> im selben Verzeichnis wie diese HTML-Datei liegt.</div>
+      
+      <div style="margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:10px">
+        <div>
+          <label style="display:block;font-size:12px;color:var(--mu);margin-bottom:4px">Werktitel eingeben:</label>
+          <input type="text" class="fc-title" placeholder="z. B. 5. Sinfonie (1. Satz)" style="width:100%;padding:8px 12px;border-radius:8px;border:1px solid var(--bd);background:var(--sf);color:var(--tx);font:inherit">
+        </div>
+        <div>
+          <label style="display:block;font-size:12px;color:var(--mu);margin-bottom:4px">Komponist eingeben:</label>
+          <input type="text" class="fc-composer" placeholder="z. B. Ludwig van Beethoven" style="width:100%;padding:8px 12px;border-radius:8px;border:1px solid var(--bd);background:var(--sf);color:var(--tx);font:inherit">
+        </div>
+      </div>
+      <div style="margin-top:8px;display:flex;align-items:center;gap:10px">
+        <button class="btn s hb-check" type="button" style="padding:6px 14px;font-size:12px">✔️ Überprüfen</button>
+        <span class="hb-feedback" style="font-size:13px;font-weight:600"></span>
+      </div>
+
       <div class="hb-sol" id="hb-sol-${idx}">
         <p style="margin:0;color:var(--tx)"><b>Werktitel:</b> ${item.title}</p>
         <p style="margin:4px 0 0;color:var(--a2)"><b>Komponist:</b> ${item.composer}</p>
@@ -751,6 +773,10 @@ function renderHB(){
     const timeEl=card.querySelector(".c-time");
     const seekEl=card.querySelector(".c-seek");
     const muteBtn=card.querySelector(".c-mute");
+    const checkBtn=card.querySelector(".hb-check");
+    const titleInput=card.querySelector(".fc-title");
+    const composerInput=card.querySelector(".fc-composer");
+    const feedbackEl=card.querySelector(".hb-feedback");
     let seeking=false;
 
     playBtn.onclick=()=>{
@@ -794,6 +820,40 @@ function renderHB(){
     muteBtn.onclick=()=>{
       aud.muted=!aud.muted;
       muteBtn.textContent=aud.muted?"🔇":"🔊";
+    };
+
+    const targetTitle=decodeURIComponent(card.dataset.title);
+    const targetComposer=decodeURIComponent(card.dataset.composer);
+
+    checkBtn.onclick=()=>{
+      const valTitle=normalizeStr(titleInput.value);
+      const valComp=normalizeStr(composerInput.value);
+      
+      const okTitle = valTitle.length > 0 && normalizeStr(targetTitle).includes(valTitle) || valTitle === normalizeStr(targetTitle);
+      // Let's make the check robust: exact normalized match or containment for composer (e.g. user types "beethoven" matches "Ludwig van Beethoven")
+      const normTargetComp = normalizeStr(targetComposer);
+      const okComp = valComp.length > 0 && (normTargetComp === valComp || normTargetComp.includes(valComp) || valComp.includes(normTargetComp));
+
+      // Also check strictness:
+      const strictTitle = normalizeStr(targetTitle) === valTitle;
+      const strictComp = normTargetComp === valComp;
+
+      if(strictTitle && strictComp){
+        feedbackEl.style.color="var(--a2)";
+        feedbackEl.textContent="🎉 Perfekt! Werktitel und Komponist sind absolut korrekt!";
+        titleInput.style.borderColor="var(--a2)";
+        composerInput.style.borderColor="var(--a2)";
+      }else if(okTitle && okComp){
+        feedbackEl.style.color="var(--a1)";
+        feedbackEl.textContent="👍 Fast richtig / Sinnvoll erkannt, aber achte auf die exakte Schreibweise!";
+        titleInput.style.borderColor="var(--a1)";
+        composerInput.style.borderColor="var(--a1)";
+      }else{
+        feedbackEl.style.color="var(--a3)";
+        feedbackEl.textContent="❌ Noch nicht ganz korrekt. Probiere es weiter!";
+        if(!okTitle) titleInput.style.borderColor="var(--a3)";
+        if(!okComp) composerInput.style.borderColor="var(--a3)";
+      }
     };
 
     const lastSrc=aud.querySelector("source:last-of-type");
