@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Die Reichseinigung &amp; das Deutsche Kaiserreich</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap">
+  <style>
+    :root{--bg:#0f0e17;--sf:#1a1928;--cd:#22213a;--a1:#e8a838;--a2:#4ecdc4;--a3:#ff6b6b;--a4:#a8dadc;--tx:#fffffe;--mu:#a7a9be;--bd:rgba(255,255,255,.07);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+    html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.6 "DM Sans",system-ui,sans-serif;min-height:100vh;overflow-x:hidden}
+    body::before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse 80% 50% at 20% 10%,rgba(232,168,56,.08),transparent 60%),radial-gradient(ellipse 60% 40% at 80% 80%,rgba(78,205,196,.07),transparent 60%);pointer-events:none;z-index:0}
+    header,.tabs,main,footer{position:relative;z-index:1;max-width:1100px;margin-left:auto;margin-right:auto;padding-left:24px;padding-right:24px}
+    header{text-align:center;padding-top:48px;padding-bottom:32px;border-bottom:1px solid var(--bd)}
+    .badge{display:inline-block;background:rgba(232,168,56,.15);border:1px solid rgba(232,168,56,.4);color:var(--a1);font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:6px 16px;border-radius:20px;margin-bottom:20px}
+    h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.2;margin:0 0 .5em}
+    h1{font-size:clamp(32px,5vw,56px);font-weight:900;margin-bottom:12px;background:linear-gradient(135deg,#fffffe,var(--a1));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+    header p{color:var(--mu);margin:0}
+    h2{font-size:22px;font-weight:700;margin:1.6em 0 20px;display:flex;align-items:center;gap:12px}h2::after{content:"";flex:1;height:1px;background:var(--bd)}
+    section>h2:first-child{margin-top:0}h3{font-size:17px;font-weight:700;color:var(--tx)}
+    .tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:28px;margin-bottom:32px}
+    .tab{padding:10px 18px;border-radius:10px;border:1px solid var(--bd);background:var(--sf);color:var(--mu);font:500 13px "DM Sans",sans-serif;cursor:pointer;transition:all .2s}
+    .tab:hover{border-color:var(--a1);color:var(--a1)}.tab[aria-selected=true]{background:var(--a1);border-color:var(--a1);color:#0f0e17;font-weight:600}
+    button:focus-visible,input:focus-visible,select:focus-visible,.fc:focus-visible{outline:3px solid var(--a2);outline-offset:2px}
+    main{padding-bottom:16px}section{display:none}section.on{display:block;animation:fi .4s ease}
+    @keyframes fi{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    p{color:var(--mu);font-size:14px;line-height:1.7;margin:.4em 0}b,strong{color:var(--tx)}
+    .c{background:var(--cd);border:1px solid var(--bd);border-radius:16px;padding:24px;margin:14px 0;transition:transform .2s,border-color .2s}.c:hover{border-color:rgba(255,255,255,.15)}
+    .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:14px 0}.g .c{margin:0}.g .c:hover{transform:translateY(-3px)}
+    .card-icon{font-size:28px;margin-bottom:12px}
+    .k{background:var(--cd);border:1px solid rgba(232,168,56,.3);border-left:4px solid var(--a1);border-radius:12px;padding:18px 22px;margin:14px 0;color:var(--mu);font-size:14px;line-height:1.7}
+    .w{background:rgba(255,107,107,.1);border:1px solid rgba(255,107,107,.3);border-left:4px solid var(--a3);border-radius:12px;padding:14px 18px;margin:14px 0;color:var(--mu);font-size:13.5px}
+    ul{list-style:none;padding:0;margin:.3em 0}ul li{position:relative;padding:6px 0 6px 22px;color:var(--mu);font-size:13.5px;line-height:1.55;border-bottom:1px solid var(--bd)}
+    ul li:last-child{border-bottom:0}ul li::before{content:"→";position:absolute;left:0;color:var(--a1)}li ul{margin-top:4px}li ul li{border:0;padding-top:3px;padding-bottom:3px}
+    ol{padding-left:1.4em;margin:.4em 0}ol li{color:var(--mu);font-size:13.5px;padding:5px 0 5px 6px}ol li::marker{color:var(--a1);font-weight:700}
+    .tag{display:inline-block;background:rgba(232,168,56,.2);color:var(--a1);border-radius:6px;padding:3px 10px;font-weight:600;font-size:12px;letter-spacing:.5px}
+    .tw{background:var(--cd);border:1px solid var(--bd);border-radius:16px;overflow-x:auto;margin:14px 0}table{border-collapse:collapse;width:100%;min-width:480px}
+    th,td{padding:12px 18px;text-align:left;vertical-align:top;border-bottom:1px solid var(--bd);font-size:13.5px;color:var(--mu)}
+    th{background:rgba(232,168,56,.1);color:var(--a1);font-weight:600}tr:last-child td{border-bottom:0}td:first-child{color:var(--tx);font-weight:500}
+    .c .tw{background:var(--sf)}.pn td,.pn th{text-align:center;min-width:70px;border:1px solid var(--bd)}.pn td:first-child{font-weight:400}
+    .btn{border:0;background:var(--a1);color:#0f0e17;border-radius:10px;padding:10px 18px;font:600 13px "DM Sans",sans-serif;cursor:pointer;transition:all .2s}.btn:hover{filter:brightness(1.1)}
+    .btn.s{background:var(--sf);color:var(--mu);border:1px solid var(--bd)}.btn.s:hover{border-color:var(--a1);color:var(--a1)}
+    .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0}
+    .fc{min-height:220px;display:flex;align-items:center;justify-content:center;text-align:center;font:700 22px/1.4 "Playfair Display",Georgia,serif;cursor:pointer;background:var(--cd);border:1px solid rgba(232,168,56,.4);box-shadow:0 0 40px rgba(232,168,56,.08);border-radius:20px;padding:28px;user-select:none;transition:all .2s}
+    .fc.back{background:linear-gradient(135deg,var(--a1),#f0c36a);color:#0f0e17;font:500 17px/1.6 "DM Sans",sans-serif}
+    .bar{height:10px;background:var(--sf);border:1px solid var(--bd);border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--a1),var(--a2));width:0;transition:width .3s}
+    .opt{display:block;width:100%;text-align:left;margin:10px 0;border:1px solid var(--bd);background:var(--sf);color:var(--mu);border-radius:10px;padding:12px 16px;font:13.5px "DM Sans",sans-serif;cursor:pointer;transition:all .2s}
+    .opt:hover:not(:disabled){border-color:var(--a1);color:var(--tx)}.opt.ok{background:rgba(78,205,196,.15);border-color:var(--a2);color:var(--a2)}.opt.no{background:rgba(255,107,107,.15);border-color:var(--a3);color:var(--a3)}
+    .chk label{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--bd);cursor:pointer;color:var(--mu);font-size:14px}.chk label:last-child{border:0}.chk label:hover{color:var(--tx)}.chk input{width:20px;height:20px;margin-top:1px;accent-color:var(--a2)}
+    select{font:inherit;padding:8px 10px;border-radius:8px;border:1px solid var(--bd);background:var(--sf);color:var(--tx)}small{color:var(--mu)}
+    .tl{position:relative;padding-left:28px;margin:16px 0}
+    .tl::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:rgba(232,168,56,.35)}
+    .tl-item{position:relative;margin-bottom:18px}
+    .tl-item::before{content:"";position:absolute;left:-25px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--a1);box-shadow:0 0 0 4px rgba(232,168,56,.18)}
+    .tl-year{display:inline-block;background:rgba(78,205,196,.15);color:var(--a2);border:1px solid rgba(78,205,196,.35);border-radius:6px;padding:2px 9px;font-size:12px;font-weight:600;margin-bottom:6px}
+    footer{text-align:center;padding-top:40px;padding-bottom:32px;color:var(--mu);font-size:12px;border-top:1px solid var(--bd);margin-top:60px}footer span{color:var(--a1)}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">Geschichte · Sekundarstufe II · Klausurvorbereitung</div>
+    <h1>Reichseinigung &amp; Kaiserreich</h1>
+    <p>Otto von Bismarck, die Reichseinigungskriege, Verfassung und Innenpolitik (1848–1918)</p>
+  </header>
+
+  <div class="tabs" role="tablist" id="nav"></div>
+
+  <main>
+    <!-- TAB 1: EINIGUNGSKRIEGE -->
+    <section id="t1">
+      <h2>Ausgangslage nach 1848 &amp; Hegemoniekonflikt</h2>
+      <div class="k"><b>Dualismus / Hegemonialmachtstreben:</b> Nach dem Scheitern der Revolution von 1848 und der Auflösung der Nationalversammlung in der Frankfurter Paulskirche wurde der Deutsche Bund reaktiviert. Es entstand ein scharfer Machtkampf um die Vorherrschaft zwischen Preußen und Österreich.</div>
+
+      <div class="g">
+        <div class="c">
+          <div class="card-icon">🏛️</div>
+          <h3>Der Deutsche Bund (1815–1866)</h3>
+          <ul>
+            <li>Lockerer Staatenbund aus <b>35 eigenständigen Ländern</b> und <b>4 freien Städten</b>.</li>
+            <li><b>Österreich</b> oblag traditionell die Führung im Deutschen Bund.</li>
+            <li>Keine einheitliche Reichsgewalt und kein geeinter Nationalstaat nach 1848.</li>
+          </ul>
+        </div>
+        <div class="c">
+          <div class="card-icon">⚔️</div>
+          <h3>Preußen &amp; Bismarck ab 1862</h3>
+          <ul>
+            <li>Stärke Preußens lag im <b>wirtschaftlichen</b> und <b>militärischen Bereich</b>.</li>
+            <li><b>1862</b> wird <b>Otto von Bismarck</b> preußischer Ministerpräsident.</li>
+            <li>Ziel: Verdrängung Österreichs aus dem Deutschen Bund und Einigung Deutschlands durch „Blut und Eisen“.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>Die drei Reichseinigungskriege (1864–1871)</h2>
+      <div class="tw">
+        <table>
+          <tr>
+            <th>Jahr &amp; Krieg</th>
+            <th>Beteiligte</th>
+            <th>Ergebnisse &amp; Folgen</th>
+          </tr>
+          <tr>
+            <td><b>1864</b><br><span class="tag">Deutsch-Dänischer Krieg</span></td>
+            <td>Dänemark gegen Preußen und Österreich</td>
+            <td>
+              <ul>
+                <li><b>Dänemark</b> = Kriegsverlierer.</li>
+                <li>Abgabe der Herzogtümer <b>Schleswig und Holstein</b> an Österreich (laut Skript; Streit um deren Verwaltung).</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td><b>1866</b><br><span class="tag">Preußisch-Österreichischer Krieg</span></td>
+            <td>Preußen + 7 norddeutsche Staaten gegen Österreich + übrige deutsche Staaten</td>
+            <td>
+              <ul>
+                <li><b>Preußen</b> = Kriegsgewinner; <b>Auflösung des Deutschen Bundes</b> und Beseitigung des Dualismus.</li>
+                <li><b>1867:</b> Gründung des <b>Norddeutschen Bundes</b> unter Führung Preußens; <b>4 süddeutsche Staaten</b> blieben zunächst selbstständig.</li>
+                <li>Vormachtstellung Preußens in Deutschland, Großmachtstellung in Europa; Rivalität mit <b>Frankreich</b> (Kaiser <b>Napoleon III.</b>).</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <td><b>1870/71</b><br><span class="tag">Deutsch-Französischer Krieg</span></td>
+            <td>Frankreich gegen alle deutschen Staaten (inkl. Norddeutscher Bund; Neutralität Österreichs)</td>
+            <td>
+              <ul>
+                <li>Gemeinsamer Sieg der deutschen Staaten unter preußischem Oberbefehl.</li>
+                <li>Abtretung von <b>Elsass und Lothringen</b> sowie <b>5 Mrd. Francs</b> Kriegsentschädigung.</li>
+                <li>Süddeutsche Staaten stimmen Beitritt zu einem <b>kleindeutschen Nationalstaat</b> unter preußischer Führung zu.</li>
+              </ul>
+            </td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="w"><b>Ergänzung &amp; Einordnung (steht nicht im Skript):</b> Im Skript heißt es bei 1864 verkürzt, Schleswig und Holstein seien an Österreich abgegeben worden und „diese streiten sich um deren Verwaltung“. Historisch genau wurden Schleswig und Holstein im Wiener Frieden 1864 gemeinsam an Preußen und Österreich abgetreten und 1865 im Gasteiner Vertrag aufgeteilt (Schleswig unter preußische, Holstein unter österreichische Verwaltung), was den Konflikt von 1866 auslöste.</div>
+    </section>
+
+    <!-- TAB 2: VERFASSUNG & KAISERREICH -->
+    <section id="t2">
+      <h2>Gründung &amp; Charakter des Deutschen Kaiserreichs</h2>
+      <div class="k"><b>Reichsgründung von „oben“:</b> Am <b>18.1.1871</b> wurde das Deutsche Reich im Spiegelsaal von Versailles proklamiert. Die Einigung erfolgte nicht durch das Volk („von unten“), sondern durch Fürsten und Militärführer als <b>kleindeutsche Lösung</b> (ohne Österreich) in Form eines Bundesstaates aus <b>25 Einzelstaaten</b>.</div>
+
+      <div class="g">
+        <div class="c">
+          <div class="card-icon">👑</div>
+          <h3>Kaiser &amp; Reichskanzler</h3>
+          <ul>
+            <li><b>Deutscher Kaiser (Wilhelm I.):</b> oberste Stelle, Erbmonarchie, völkerrechtliche Vertretung, alleiniger Oberbefehl über das Heer, beruft und löst den Reichstag auf; zugleich <b>König von Preußen</b>.</li>
+            <li><b>Reichskanzler (Otto von Bismarck):</b> Chef der Regierung („oberster Beamter“), zugleich <b>Preußischer Ministerpräsident</b> und Vorsitzender des Bundesrats.</li>
+            <li><b>Reichsregierung:</b> weisungsgebundene Staatssekretäre.</li>
+          </ul>
+        </div>
+        <div class="c">
+          <div class="card-icon">⚖️</div>
+          <h3>Legislative &amp; Wahlrecht</h3>
+          <ul>
+            <li><b>Reichstag:</b> 397 Abgeordnete; gewählt alle <b>3 Jahre</b> (ab <b>1888</b> alle <b>5 Jahre</b>) nach allgemeinem, gleichem und geheimem Wahlrecht (Mehrheitswahlrecht) für <b>männliche Bürger über 25 Jahre</b>. Aufgaben: Etatbewilligung, Gesetzesinitiative, Gesetzesbeschlüsse; „kontrolliert“ den Kanzler nur begrenzt.</li>
+            <li><b>Bundesrat:</b> 58 Vertreter der Regierungen (<b>17 davon aus Preußen</b>; Veto mit <b>14 Stimmen</b>), weisungsgebundene Vertreter der 25 Landesregierungen (ab <b>1911</b> auch Elsass-Lothringen).</li>
+          </ul>
+        </div>
+        <div class="c">
+          <div class="card-icon">🗺️</div>
+          <h3>Stellung Preußens &amp; Grundrechte</h3>
+          <ul>
+            <li><b>Hegemonialstellung Preußens:</b> <b>2/3 des Territoriums</b> und <b>3/5 der Bevölkerung</b>, Personalunion sowie preußische Reichsfunktionen.</li>
+            <li><b>Kein Grundrechtskatalog</b> in der Reichsverfassung → Schwäche der Volksvertretung.</li>
+            <li><b>Obrigkeitsstaat</b> mit monarchischem Prinzip; Rückschritt gegenüber 1849 und undemokratisches Dreiklassenwahlrecht in Preußen.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tw">
+        <table>
+          <tr>
+            <th>Verfassungsorgan / Merkmal</th>
+            <th>Zusammensetzung / Stellung</th>
+            <th>Wesentliche Befugnisse &amp; Grenzen</th>
+          </tr>
+          <tr>
+            <td><b>Deutscher Kaiser</b></td>
+            <td>Erbmonarch (Wilhelm I.), in Personalunion König von Preußen</td>
+            <td>Völkerrechtliche Vertretung, alleiniger militärischer Oberbefehl, Einberufung/Auflösung des Reichstags.</td>
+          </tr>
+          <tr>
+            <td><b>Reichskanzler</b></td>
+            <td>Von Kaiser ernannt (Bismarck), zugleich Preußischer Ministerpräsident &amp; Bundesratsvorsitzender</td>
+            <td>Regierungschef („oberster Beamter“); gegenüber dem Reichstag nicht parlamentarisch verantwortlich.</td>
+          </tr>
+          <tr>
+            <td><b>Reichstag</b></td>
+            <td>397 Abgeordnete; Männer über 25 Jahre, allgemein, gleich, geheim (alle 3 J., ab 1888 alle 5 J.)</td>
+            <td>Etatbewilligung, Gesetzesinitiative und -beschlüsse; kein Grundrechtskatalog zur Absicherung der Bürger.</td>
+          </tr>
+          <tr>
+            <td><b>Bundesrat</b></td>
+            <td>58 Stimmen der Landesregierungen (17 Preußen; ab 1911 auch Elsass-Lothringen)</td>
+            <td>Zustimmung zu Gesetzen, Verwaltungsvorschriften, Kontrolle der Exekutive; Veto bereits ab 14 Stimmen.</td>
+          </tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 3: INNENPOLITIK & MILITARISMUS -->
+    <section id="t3">
+      <h2>Bismarcks Innenpolitik: „Reichsfeinde“ &amp; Taktik</h2>
+      <div class="k"><b>Antiparlamentarische Haltung &amp; „Schaukelstuhlprinzip“:</b> Bismarck lehnte jede Mitbestimmung oder Mitverantwortung des Volkes an der Regierung ab und bekämpfte sogenannte „Reichsfeinde“, die den Obrigkeitsstaat gefährden könnten. Im <b>„Schaukelstuhlprinzip“</b> nutzte er wechselnde Partner und Koalitionen (z. B. Liberale oder Konservative), ohne sich dauerhaft auf eine Partei festzulegen.</div>
+
+      <div class="g">
+        <div class="c">
+          <div class="card-icon">🏭</div>
+          <h3>Kampf gegen Sozialdemokraten</h3>
+          <ul>
+            <li><b>Ursache:</b> Forderungen nach Verbesserung der sozialen Lage, Klassengesellschaft, politischer Gleichberechtigung und Nationalstaatsgedanke; Bedrohung für Großindustrielle.</li>
+            <li><b>Anlass:</b> <b>2 Attentate im Mai und Juni 1878</b> auf Wilhelm I. (fälschlicherweise den Sozialisten angelastet).</li>
+            <li><b>Ziel:</b> Reichstagsauflösung („Sozialistenfurcht“ → Konservative als Sieger) und Schwächung der SPD.</li>
+            <li><b>Mittel („Zuckerbrot und Peitsche“):</b> <b>Sozialistengesetz</b> (bis <b>1890</b>: Verbot von Parteiorganisationen, parteinahen Gewerkschaften, Parteipresse) + <b>Sozialgesetzgebung</b> (kostenlose Unfallversicherung, gesetzliche Krankenversicherung für Arbeiter; Skript-Hinweis: Versicherungen Lb. S. 55).</li>
+            <li><b>Ergebnis (Misserfolg):</b> Schwächung scheiterte; Sonderstrafrecht führte zur Radikalisierung und Umgehung (Parteipresse im Ausland, Arbeitersport- und Gesangsvereine; <b>1906</b> Diäten mit Linken durchgesetzt; <b>1912</b> stärkste Fraktion).</li>
+          </ul>
+        </div>
+        <div class="c">
+          <div class="card-icon">⛪</div>
+          <h3>„Kulturkampf“ gegen die kath. Kirche</h3>
+          <ul>
+            <li><b>Ursache:</b> Unterstellung, katholische Kirche und Zentrumspartei seien von Rom ferngesteuert und unterstützten „reichsfeindliche“ Kräfte.</li>
+            <li><b>Anlass:</b> <b>Unfehlbarkeitsdogma</b> des Papstes <b>1870</b> (starke Betonung päpstlicher Autorität).</li>
+            <li><b>Ziel:</b> Begrenzung des kirchlichen Einflusses, Schwächung und Sicherung staatlicher Autonomie.</li>
+            <li><b>Mittel (mit Liberalen):</b> <b>1871 Kanzelparagraph</b> (Strafandrohung bei politischen Äußerungen in Predigten), <b>1872 Schulaufsichtsgesetz</b> (Aufhebung geistlicher Schulinspektion in Preußen, staatliche Aufsicht), Verbot des Jesuitenordens, <b>1873 Maigesetze</b> (staatliche Aufsicht über Kirchen, staatlicher Abschluss für Geistliche), <b>1875 obligatorische Zivilehe</b>, Stopp staatlicher Gelder an katholische Kirche in Preußen.</li>
+            <li><b>Ergebnis (Niederlage/Kompromiss):</b> Papst erklärte preußische Kirchengesetze für ungültig, stärkte Gläubige und Zentrumspartei; nach Trennung von Liberalen und Tod des Papstes Beilegung mit Rücknahme der meisten Maßnahmen, aber <b>Erhalt von Zivilehe und Kanzelparagraph</b>.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>Militarismus, Nationalismus &amp; Denkmäler</h2>
+      <div class="g">
+        <div class="c">
+          <div class="card-icon">🎖️</div>
+          <h3>Militarismus</h3>
+          <ul>
+            <li>Überbetonung militärischer Werte/Verhaltensweisen und Übertragung auf Gesellschaft und Privatleben.</li>
+            <li>„Schule der Nation“ und gesellschaftlicher Integrationsfaktor (Uniformierung, militärische Erziehungsideale, Paraden, Wehrdienst als Voraussetzung für beruflichen Aufstieg).</li>
+            <li>Kaiser hat alleinige Befehlsgewalt („Staat im Staate“); „des Kaisers liebstes Kind“ = <b>Flotte</b>.</li>
+          </ul>
+        </div>
+        <div class="c">
+          <div class="card-icon">🏛️</div>
+          <h3>Nationalismus &amp; Denkmäler</h3>
+          <ul>
+            <li>Ursprünglicher Nationalstolz (Geschichte, Sprache, Kultur, Religion, Lebensraum) steigerte sich zur Überlegenheit gegenüber anderen Völkern.</li>
+            <li>Überordnung der Gemeinschaft, Ablehnung von Grundrechten und Parlamentarismus; Errichtung von Nationaldenkmälern.</li>
+            <li><b>Methode Interpretation von Denkmälern:</b> Bismarck-Denkmäler des ausgehenden 19. Jh. zeigen die zeitgenössische Einschätzung als „Reichsgründer“ und dienen heute als Quellen für Wahrnehmungen der Zeitgenossen.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="w"><b>Fehler &amp; Lücken im Material (gekennzeichnet):</b> Im Abschnitt zum Kulturkampf steht im Skript „Tod von Papst IX.“ – gemeint ist <b>Papst Pius IX.</b> (gestorben 1878). Außerdem wird in der Tabelle zu 1870/71 der Satz „süddt. Staaten stimmen Beitritt in einen kleindt. Nationalstaat unter preußischer Führung zu“ durch den Seitenumbruch abgeschnitten; er ist hier vollständig ergänzt.</div>
+    </section>
+
+    <!-- TAB 4: PRAXIS -->
+    <section id="t4">
+      <h2>Zeitstrahl: Weg zum Kaiserreich &amp; Innenpolitik</h2>
+      <div class="c">
+        <div class="tl">
+          <div class="tl-item"><span class="tl-year">Nach 1848</span><p>Scheitern der Revolution, Auflösung der Paulskirche, Reaktivierung des Deutschen Bundes (35 Länder, 4 Städte) und Dualismus Preußen – Österreich.</p></div>
+          <div class="tl-item"><span class="tl-year">1862</span><p>Bismarck wird preußischer Ministerpräsident; Ziel ist die Verdrängung Österreichs aus dem Deutschen Bund („Blut und Eisen“).</p></div>
+          <div class="tl-item"><span class="tl-year">1864</span><p>Deutsch-Dänischer Krieg: Dänemark unterliegt; Schleswig und Holstein gehen an Österreich (laut Skript; Streit um Verwaltung).</p></div>
+          <div class="tl-item"><span class="tl-year">1866 / 1867</span><p>Preußisch-Österreichischer Krieg: Sieg Preußens, Auflösung des Deutschen Bundes, 1867 Norddeutscher Bund; 4 süddeutsche Staaten zunächst selbstständig.</p></div>
+          <div class="tl-item"><span class="tl-year">1870 / 1871</span><p>Deutsch-Französischer Krieg: Elsass, Lothringen und 5 Mrd. Francs; am <b>18.1.1871</b> Kaiserproklamation in Versailles (kleindeutsche Lösung).</p></div>
+          <div class="tl-item"><span class="tl-year">1871–1890</span><p>Kulturkampf (ab 1871 mit Kanzelparagraph, Schulaufsichtsgesetz, Maigesetzen, Zivilehe) und Sozialistengesetze (1878–1890) neben Sozialgesetzgebung.</p></div>
+        </div>
+      </div>
+
+      <h2>Begriffsvergleich: „Reichsgründung von oben“ vs. 1848/49</h2>
+      <div class="tw">
+        <table>
+          <tr>
+            <th>Kriterium</th>
+            <th>1848/49 (Paulskirche)</th>
+            <th>1871 (Deutsches Kaiserreich)</th>
+          </tr>
+          <tr>
+            <td><b>Träger der Einigung</b></td>
+            <td>Nationalversammlung / Volk („von unten“)</td>
+            <td>Fürsten &amp; Militärführer unter preußischer Führung („von oben“)</td>
+          </tr>
+          <tr>
+            <td><b>Grundrechte</b></td>
+            <td>Grundrechtskatalog vorgesehen</td>
+            <td>Kein Grundrechtskatalog in der Reichsverfassung</td>
+          </tr>
+          <tr>
+            <td><b>Machtschwerpunkt</b></td>
+            <td>Parlamentarische / konstitutionelle Ansätze</td>
+            <td>Monarchisches Prinzip, Obrigkeitsstaat, Hegemonie Preußens</td>
+          </tr>
+        </table>
+      </div>
+
+      <h2>Operatoren-Hilfe: Quellen- &amp; Denkmalanalyse</h2>
+      <div class="c">
+        <p>Wähle einen Operator aus dem Geschichtsunterricht, um das typische Vorgehen für die Klausur abzurufen:</p>
+        <div class="row">
+          <select id="opSel" aria-label="Operator auswählen">
+            <option value="nennen">nennen</option>
+            <option value="beschreiben">beschreiben</option>
+            <option value="erlaeutern">erläutern / erklären</option>
+            <option value="begruenden">begründen</option>
+            <option value="auswerten">auswerten / interpretieren (z. B. Denkmäler)</option>
+          </select>
+          <button class="btn" id="opBtn">Vorgehen anzeigen</button>
+        </div>
+        <div class="k" id="opOut"></div>
+      </div>
+    </section>
+
+    <!-- TAB 5: KARTEIKARTEN -->
+    <section id="kar">
+      <h2>Karteikarten</h2>
+      <p id="kinfo" class="k"></p>
+      <div class="fc" id="card" tabindex="0" role="button" aria-label="Karte umdrehen"></div>
+      <div class="row">
+        <button class="btn s" id="kp">Zurück</button>
+        <button class="btn s" id="kf">Umdrehen</button>
+        <button class="btn s" id="kn">Weiter</button>
+        <button class="btn" id="kok">Gewusst</button>
+        <button class="btn s" id="kno">Nochmal</button>
+        <button class="btn s" id="ksh">Mischen</button>
+      </div>
+    </section>
+
+    <!-- TAB 6: QUIZ -->
+    <section id="qz">
+      <h2>Quiz</h2>
+      <div id="qbox"></div>
+    </section>
+
+    <!-- TAB 7: FORTSCHRITT -->
+    <section id="cl">
+      <h2>Fortschritt</h2>
+      <div class="bar"><i id="pb"></i></div>
+      <p id="pt" class="k"></p>
+      <div class="c chk" id="cbox"></div>
+      <button class="btn s" id="crs">Zurücksetzen</button>
+    </section>
+
+    <!-- TAB 8: LERNTIPPS -->
+    <section id="tip">
+      <h2>Lerntipps für die Klausur</h2>
+      <div class="g">
+        <div class="c">
+          <div class="card-icon">🌙</div>
+          <h3>Vorabend</h3>
+          <ul>
+            <li>Kriege (1864, 1866, 1870/71) und Jahreszahlen (1862, 1871, 1878, 1890) noch einmal durchsprechen.</li>
+            <li>Verfassungsschema (Kaiser, Kanzler, Reichstag, Bundesrat) frei skizzieren.</li>
+            <li>Früh schlafen gehen und Unterlagen für die Klausur bereitlegen.</li>
+          </ul>
+        </div>
+        <div class="c">
+          <div class="card-icon">🧠</div>
+          <h3>Aktiv lernen</h3>
+          <ul>
+            <li>Karteikarten ohne Blick in die Notizen beantworten und „Nochmal“-Stapel wiederholen.</li>
+            <li>Ursache, Anlass, Ziel, Mittel und Ergebnis für Kulturkampf und Sozialistengesetz vergleichen.</li>
+            <li>Eigene Formulierungen für „Reichsgründung von oben“ und „Schaukelstuhlprinzip“ üben.</li>
+          </ul>
+        </div>
+        <div class="c">
+          <div class="card-icon">✍️</div>
+          <h3>In der Klausur (Operatoren)</h3>
+          <ul>
+            <li><b>Nennen:</b> Fakten, Daten oder Begriffe knapp und sachlich aufzählen.</li>
+            <li><b>Beschreiben / Erläutern:</b> Sachverhalte strukturieren und mit historischen Zusammenhängen verknüpfen.</li>
+            <li><b>Begründen / Auswerten:</b> Argumente abwägen, Quellenkritik (inkl. Urheber/Zeitbezug) anwenden und ein begründetes Urteil fällen.</li>
+          </ul>
+        </div>
+        <div class="c">
+          <div class="card-icon">⚠️</div>
+          <h3>Typische Fehler im Thema</h3>
+          <ul>
+            <li><b>Kaiser vs. Kanzler:</b> Wilhelm I. (Oberbefehl Heer, beruft/löst Reichstag) und Bismarck (Regierungschef, Bundesratsvorsitz) nicht vertauschen.</li>
+            <li><b>Wahlrecht:</b> Reichstagswahl war allgemein, gleich und geheim (Männer ab 25 J.), aber kein Grundrechtskatalog; Preußen hatte das Dreiklassenwahlrecht.</li>
+            <li><b>Wirkung der Gesetze:</b> Sozialistengesetze und Kulturkampf führten nicht zur dauerhaften Ausschaltung der Gegner.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Viel Erfolg bei der Klausur <span>🏛️</span></footer>
+
+  <script>
+    const $=s=>document.querySelector(s);
+    const T=[
+      ["t1","⚔️ Kriege"],
+      ["t2","👑 Verfassung"],
+      ["t3","🏛️ Innenpolitik"],
+      ["t4","✏️ Praxis"],
+      ["kar","🃏 Karteikarten"],
+      ["qz","🧠 Quiz"],
+      ["cl","✅ Fortschritt"],
+      ["tip","💡 Lerntipps"]
+    ];
+    const nav=$("#nav");
+    T.forEach(([id,l])=>{const b=document.createElement("button");b.textContent=l;b.className="tab";b.setAttribute("role","tab");b.dataset.t=id;b.onclick=()=>show(id);nav.append(b)});
+    function show(id){document.querySelectorAll("section").forEach(s=>s.classList.toggle("on",s.id===id));nav.querySelectorAll("button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===id));scrollTo(0,0)}
+    show(T[0][0]);
+
+    const OP={
+      nennen:"<b>Nennen:</b> Zähle gezielt und präzise Fakten, Daten, Personen oder Begriffe auf (z. B. 1864, 1866, 1870/71 oder 397 Reichstagsabgeordnete) – ohne lange Herleitungen.",
+      beschreiben:"<b>Beschreiben:</b> Gib Strukturen, Abläufe oder Verfassungsbeziehungen geordnet und in eigenen Worten wieder, ohne bereits zu werten.",
+      erlaeutern:"<b>Erläutern / Erklären:</b> Stelle Zusammenhänge, Hintergründe und Wirkungen verständlich dar (z. B. wie die Personalunion die Hegemonie Preußens stützte).",
+      begruenden:"<b>Begründen:</b> Leite Ursachen, Motive oder Entscheidungen schlüssig her und belege sie mit historischen Fakten (z. B. warum Bismarck Sozialistengesetze erließ).",
+      auswerten:"<b>Auswerten / Interpretieren:</b> Ordne die Quelle (Text, Schema oder Denkmal wie ein Bismarck-Denkmal) zeitlich und inhaltlich ein, deute die Aussagen/Darstellungsmittel und prüfe die Perspektive des Urhebers."
+    };
+    $("#opBtn").onclick=()=>{$("#opOut").innerHTML=OP[$("#opSel").value]};
+    $("#opOut").innerHTML=OP["nennen"];
+
+    let C=[
+      ["Was kennzeichnete den Deutschen Bund nach 1848?","Lockerer Staatenbund aus 35 eigenständigen Ländern und 4 freien Städten; Dualismus zwischen Preußen und Österreich."],
+      ["Worin lag die Stärke Preußens, worin die Rolle Österreichs nach 1848?","Preußen war wirtschaftlich und militärisch stark; Österreich hatte die Führung im Deutschen Bund."],
+      ["Wann wurde Bismarck preußischer Ministerpräsident und was war sein Ziel?","1862; Verdrängung Österreichs aus dem Deutschen Bund und Reichseinigung durch „Blut und Eisen“."],
+      ["Wer kämpfte 1864 im Deutsch-Dänischen Krieg gegeneinander?","Dänemark gegen Preußen und Österreich."],
+      ["Was war das Ergebnis des Krieges von 1864 (laut Skript)?","Dänemark verlor; Schleswig und Holstein gingen an Österreich (Streit um die Verwaltung)."],
+      ["Welche Folgen hatte der Krieg von 1866?","Preußen siegte; Auflösung des Deutschen Bundes, Ende des Dualismus, 1867 Norddeutscher Bund; 4 süddeutsche Staaten blieben zunächst selbstständig."],
+      ["Welche Kriegsentschädigung und Gebiete erhielt die deutsche Seite 1870/71?","Elsass und Lothringen sowie 5 Mrd. Francs Kriegsentschädigung."],
+      ["Wann und wo wurde das Deutsche Reich proklamiert?","Am 18.1.1871 im Spiegelsaal von Versailles."],
+      ["Was bedeutet „Reichsgründung von oben“?","Einigung durch Fürsten und Militärführer statt durch das Volk."],
+      ["Was ist die „kleindeutsche Lösung“?","Einigung eines deutschen Nationalstaates ohne Österreich."],
+      ["Wie viele Einzelstaaten umfasste das Deutsche Reich als Bundesstaat?","25 Einzelstaaten."],
+      ["Welche Ämter vereinte der Deutsche Kaiser (Wilhelm I.)?","Kaiser, Erbmonarch, Oberbefehlshaber des Heeres, völkerrechtliche Vertretung und zugleich König von Preußen."],
+      ["Welche Ämter vereinte der Reichskanzler (Bismarck)?","Chef der Regierung („oberster Beamter“), zugleich Preußischer Ministerpräsident und Vorsitzender des Bundesrats."],
+      ["Wer durfte den Reichstag wählen und wie oft fand die Wahl statt?","Männliche Bürger über 25 Jahre (allgemein, gleich, geheim); alle 3 Jahre, ab 1888 alle 5 Jahre."],
+      ["Wie viele Abgeordnete hatte der Reichstag und wie viele Stimmen der Bundesrat?","Reichstag: 397 Abgeordnete; Bundesrat: 58 Stimmen (17 aus Preußen; Veto ab 14 Stimmen)."],
+      ["Welchen Anteil an Territorium und Bevölkerung hatte Preußen im Reich?","2/3 des Territoriums und 3/5 der Bevölkerung."],
+      ["Welcher gravierende Mangel bestand bei den Grundrechten?","Es fehlte ein Grundrechtskatalog in der Verfassung, was die Volksvertretung schwächte."],
+      ["Was war Bismarcks „Schaukelstuhlprinzip“?","Wechselnde Partner und Koalitionen ohne feste Bindung an eine Partei, um eigene Ziele zu erreichen."],
+      ["Welcher Anlass diente 1878 für das Vorgehen gegen Sozialdemokraten?","Zwei Attentate im Mai und Juni 1878 auf Wilhelm I. (fälschlicherweise den Sozialisten angelastet)."],
+      ["Welche beiden Stränge umfasste Bismarcks Politik gegenüber Arbeitern?","Sozialistengesetz (bis 1890: Verbot von Organisation, Gewerkschaften, Presse) und Sozialgesetzgebung (Unfall- und Krankenversicherung)."],
+      ["Warum scheiterte das Ziel, die Sozialdemokratie zu schwächen?","Umgehung durch Auslandsdruck, Sport-/Gesangsvereine, Radikalisierung; 1906 Diäten mit Linken und 1912 stärkste Fraktion."],
+      ["Welcher Anlass löste den „Kulturkampf“ gegen die katholische Kirche aus?","Das Unfehlbarkeitsdogma des Papstes von 1870."],
+      ["Nenne wichtige Gesetze bzw. Maßnahmen des Kulturkampfes.","Kanzelparagraph (1871), Schulaufsichtsgesetz (1872), Verbot des Jesuitenordens, Maigesetze (1873), obligatorische Zivilehe (1875)."],
+      ["Was blieb nach dem Kompromiss zum Ende des Kulturkampfes bestehen?","Unter anderem die Zivilehe und der Kanzelparagraph (während die meisten übrigen Maßnahmen zurückgenommen wurden)."],
+      ["Was kennzeichnet den Militarismus im Kaiserreich?","Übertragung militärischer Werte/Verhaltensweisen auf Gesellschaft und Alltag, „Schule der Nation“, Heeresbefehl beim Kaiser, Flotte als „liebstes Kind“."],
+      ["Wozu dienen Bismarck-Denkmäler des späten 19. Jh. bei der Quellenarbeit?","Sie zeigen zeitgenössische Einschätzungen und Würdigungen als „Reichsgründer“ aus Sicht der damaligen Zeitgenossen."]
+    ],ci=0,fl=false,kn=new Set;
+    function rc(){const c=$("#card"),[q,a]=C[ci];c.className="fc"+(fl?" back":"");c.innerHTML=fl?a:q;$("#kinfo").textContent="Karte "+(ci+1)+" von "+C.length+" · gewusst: "+kn.size}
+    const mv=d=>{ci=(ci+d+C.length)%C.length;fl=false;rc()};
+    $("#card").onclick=$("#kf").onclick=()=>{fl=!fl;rc()};$("#card").onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();fl=!fl;rc()}};
+    $("#kp").onclick=()=>mv(-1);$("#kn").onclick=()=>mv(1);
+    $("#kok").onclick=()=>{kn.add(C[ci][0]);mv(1)};$("#kno").onclick=()=>{kn.delete(C[ci][0]);mv(1)};
+    $("#ksh").onclick=()=>{C.sort(()=>Math.random()-.5);ci=0;fl=false;rc()};rc();
+
+    const Q=[
+      ["Wie viele Einzelstaaten bildeten das Deutsche Reich als Bundesstaat ab 1871?",["18 Einzelstaaten","25 Einzelstaaten","35 Einzelstaaten","4 freie Städte"],1,"Das Deutsche Reich bestand als Bundesstaat aus 25 Einzelstaaten (kleindeutsche Lösung ohne Österreich)."],
+      ["Wie hoch war die Kriegsentschädigung, die 1870/71 im Zusammenhang mit dem Deutsch-Französischen Krieg genannt wird?",["1 Mrd. Taler","3 Mrd. Mark","5 Mrd. Francs","10 Mrd. Francs"],2,"Im Skript sind 5 Mrd. Francs als Kriegsentschädigung sowie die Abtretung von Elsass und Lothringen genannt."],
+      ["Wie viele Abgeordnete umfasste der Reichstag nach dem Verfassungsschema?",["250 Abgeordnete","397 Abgeordnete","58 Abgeordnete","14 Abgeordnete"],1,"Der Reichstag hatte 397 Abgeordnete; der Bundesrat umfasste 58 Vertreter (17 aus Preußen, Veto ab 14 Stimmen)."],
+      ["Welcher Anteil Preußens an Territorium und Bevölkerung des Reiches ist im Skript aufgeführt?",["1/2 Territorium und 1/2 Bevölkerung","2/3 des Territoriums und 3/5 der Bevölkerung","3/4 des Territoriums und 2/3 der Bevölkerung","1/3 des Territoriums und 3/4 der Bevölkerung"],1,"Preußen hatte eine Hegemonialstellung mit 2/3 des Territoriums und 3/5 der Bevölkerung."],
+      ["Welches Ereignis von 1870 diente als Anlass für den „Kulturkampf“?",["Die Gründung des Norddeutschen Bundes","Das Unfehlbarkeitsdogma des Papstes","Der Erlass des Sozialistengesetzes","Die Einführung des Dreiklassenwahlrechts"],1,"Anlass für den Kulturkampf war 1870 das Unfehlbarkeitsdogma des Papstes, das die päpstliche Autorität stark betonte."],
+      ["Welches Gesetz bzw. welche Regelung wurde 1871 im Zuge des Kulturkampfes eingeführt?",["Kanzelparagraph","Sozialistengesetz","Bundesrats-Vetogesetz","Allgemeines Frauenwahlrecht"],0,"1871 wurde der Kanzelparagraph erlassen, der Geistliche bei politischen Äußerungen in Predigten mit Strafe bedrohte."],
+      ["Welche Versicherungen werden im Skript im Zusammenhang mit der Sozialgesetzgebung genannt?",["Renten- und Arbeitslosenversicherung","Kostenlose Unfallversicherung und gesetzliche Krankenversicherung","Pflege- und Lebensversicherung","Bau- und Haftpflichtversicherung"],1,"Genannt sind die kostenlose Unfallversicherung sowie die gesetzliche Krankenversicherung für Arbeiter."],
+      ["Welche Wahlrechtsregelung galt für den Reichstag?",["Allgemeines, gleiches und geheimes Wahlrecht für Männer über 25 Jahre","Dreiklassenwahlrecht für alle Steuerzahler","Wahlrecht für alle Bürger ab 18 Jahren inklusive Frauen","Indirekte Wahl allein durch die Landesfürsten"],0,"Wahlberechtigt für den Reichstag waren männliche Bürger über 25 Jahre nach allgemeinem, gleichem und geheimem Wahlrecht (Mehrheitswahlrecht)."],
+      ["Wie oft fanden Reichstagswahlen ab 1888 statt?",["Alle 2 Jahre","Alle 3 Jahre","Alle 4 Jahre","Alle 5 Jahre"],3,"Ursprünglich alle 3 Jahre, ab 1888 alle 5 Jahre."],
+      ["Was beschreibt Bismarcks „Schaukelstuhlprinzip“ am treffendsten?",["Den Ausbau der kaiserlichen Hochseeflotte","Wechselnde Partner und Koalitionen ohne feste Parteibindung","Die Einführung von Grundrechten in der Verfassung","Den Verzicht auf preußische Ämter"],1,"Im „Schaukelstuhlprinzip“ nutzte Bismarck wechselnde politische Partner und Koalitionen, ohne auf eine Partei festgelegt zu sein."],
+      ["Warum war die Reichsverfassung von 1871 aus demokratischer Sicht eingeschränkt?",["Weil es keinen Kaiser gab","Weil ein Grundrechtskatalog fehlte und Kaiser/Kanzler stark standen","Weil der Reichstag allein die Regierung ernannte","Weil Preußen keine Stimmen im Bundesrat hatte"],1,"Der fehlende Grundrechtskatalog und die starke Stellung von Kaiser und Kanzler prägten den Obrigkeitsstaat."],
+      ["Welche Rolle spielte das Militär im gesellschaftlichen Leben des Kaiserreichs?",["Es war strikt auf Kasernen beschränkt und politisch bedeutungslos","Es wirkte als „Schule der Nation“ und prägte Werte, Uniformierung und Aufstiegschancen","Es unterstand allein dem Reichstag","Es wurde 1871 abgeschafft"],1,"Der Militarismus übertrug militärische Werte in Gesellschaft und Alltag; das Militär galt als „Schule der Nation“ mit dem Kaiser als oberstem Befehlshaber."]
+    ];let qi=0,qs=0;
+    function rq(){const b=$("#qbox");if(qi>=Q.length){b.innerHTML='<div class="c"><h3>Ergebnis: '+qs+' von '+Q.length+'</h3><p>'+(qs>=Q.length*.8?'Stark! Wiederhole nur noch die Fehler.':'Geh die falschen Themen nochmal in den Tabs durch.')+'</p><button class="btn" id="qr">Neu starten</button></div>';$("#qr").onclick=()=>{qi=qs=0;rq()};return}
+    const [q,o,c,e]=Q[qi];b.innerHTML='<div class="bar"><i style="width:'+(qi/Q.length*100)+'%"></i></div><div class="c"><p><b>Frage '+(qi+1)+'/'+Q.length+':</b> '+q+'</p>'+o.map((t,i)=>'<button class="opt" data-i="'+i+'">'+t+'</button>').join("")+'<div id="fb"></div></div>';
+    b.querySelectorAll(".opt").forEach(x=>x.onclick=()=>{const i=+x.dataset.i;b.querySelectorAll(".opt").forEach(y=>{y.disabled=true;if(+y.dataset.i===c)y.classList.add("ok")});if(i===c)qs++;else x.classList.add("no");$("#fb").innerHTML='<div class="k">'+(i===c?'Richtig. ':'Leider falsch. ')+e+'</div><button class="btn" id="qn">Weiter</button>';$("#qn").onclick=()=>{qi++;rq()}})}rq();
+
+    const L=[
+      "Die Ausgangslage nach 1848 und den Dualismus zwischen Preußen und Österreich erklären",
+      "Die Rolle Bismarcks ab 1862 und das Ziel der Verdrängung Österreichs erläutern",
+      "Die drei Reichseinigungskriege (1864, 1866, 1870/71) und ihre Ergebnisse darstellen",
+      "Die Entstehung des Norddeutschen Bundes (1867) und die Lage der süddeutschen Staaten beschreiben",
+      "Die Reichsgründung am 18.1.1871 in Versailles als „Reichsgründung von oben“ und kleindeutsche Lösung erklären",
+      "Die Stellung von Kaiser und Reichskanzler in der Verfassung des Deutschen Reiches vergleichen",
+      "Zusammensetzung und Befugnisse von Reichstag und Bundesrat erläutern",
+      "Die Hegemonialstellung Preußens (Fläche, Bevölkerung, Ämter, Bundesrat) begründen",
+      "Die Folgen des fehlenden Grundrechtskatalogs für die Volksvertretung beurteilen",
+      "Bismarcks „Schaukelstuhlprinzip“ und seine antiparlamentarische Haltung erklären",
+      "Ursache, Anlass, Ziel, Mittel und Scheitern der Sozialistengesetze darstellen",
+      "Die Sozialgesetzgebung (Unfall- und Krankenversicherung) in Bismarcks Politik einordnen",
+      "Ursache, Anlass, Maßnahmen und Ausgang des „Kulturkampfes“ erläutern",
+      "Den Militarismus als gesellschaftliche Kraft im Kaiserreich beschreiben",
+      "Nationalismus und die Auswertung von Denkmälern als historische Quellen anwenden"
+    ];let ck={};try{ck=JSON.parse(localStorage.getItem("fortschritt")||"{}")}catch(e){}
+    function rk(){$("#cbox").innerHTML=L.map((t,i)=>'<label><input type="checkbox" data-i="'+i+'"'+(ck[i]?' checked':'')+'><span>'+t+'</span></label>').join("");
+    $("#cbox").querySelectorAll("input").forEach(x=>x.onchange=()=>{ck[x.dataset.i]=x.checked;try{localStorage.setItem("fortschritt",JSON.stringify(ck))}catch(e){}up()});up()}
+    function up(){const n=L.filter((_,i)=>ck[i]).length;$("#pb").style.width=(n/L.length*100)+"%";$("#pt").textContent=n+" von "+L.length+" Themen sicher"+(n===L.length?" – bereit für die Klausur!":"")}
+    $("#crs").onclick=()=>{ck={};try{localStorage.removeItem("fortschritt")}catch(e){}rk()};rk();
+  </script>
+</body>
+</html>
